@@ -1,4 +1,4 @@
-2026-10-21
-players=8697
-added=0
-removed=1518
+2026-12-01
+players=8691
+added=7
+removed=13

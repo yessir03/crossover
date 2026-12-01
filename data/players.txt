@@ -1,29 +1,29 @@
 #CLUBS Lyon=Q704;Juventus=Q1422;Milan=Q1543;Inter=Q631;Lazio=Q2609;Barcelona=Q7156;Atalanta=Q1886;Fiorentina=Q2052;Athletic Bilbao=Q8687;Napoli=Q2641;Atlético Madrid=Q8701;Real Sociedad=Q10315;Roma=Q2739;Sevilla=Q10329;Valencia=Q10333;Everton=Q5794;PSV=Q11938;Villarreal=Q12297;Real Betis=Q8723;Bayern Münih=Q15789;Chelsea=Q9616;River Plate=Q15799;Arsenal=Q9617;Rangers=Q19597;Manchester United=Q18656;Dortmund=Q41420;Manchester City=Q50602;Aston Villa=Q18711;Hamburg=Q51974;Newcastle=Q18716;Wolfsburg=Q101859;Leverkusen=Q104761;Tottenham=Q18741;Porto=Q128446;West Ham=Q18747;Benfica=Q131499;Marseille=Q132885;Lille=Q19516;Celtic=Q19593;Feyenoord=Q134241;Boca Juniors=Q170703;Olympiakos=Q19628;Beşiktaş=Q172567;Zenit=Q29108;Shakhtar=Q172969;Werder Bremen=Q51976;Monaco=Q180305;Al Hilal=Q73965;Sporting=Q75729;Galatasaray=Q495299;Ajax=Q81888;Anderlecht=Q187528;Liverpool=Q1130849;Trabzonspor=Q192641;Bursaspor=Q203573;LA Galaxy=Q204357;PSG=Q483020;Başakşehir=Q857938;Fenerbahçe=Q6601875;Real Madrid=Q8682;Inter Miami=Q16844931;Al Nassr=Q482764;Schalke 04=Q32494;Club Brugge=Q190916;Al Ittihad=Q309480
-Lionel Messi|227|051k1o
-Cristiano Ronaldo|214|010o1c1n1p
-Diego Maradona|175|05090d14
-Neymar|157|051b1k
-Zinedine Zidane|146|011n
-David Beckham|139|020o0w1j1k1n
-Kylian Mbappé|133|1a1k1n
+Lionel Messi|228|051k1o
+Cristiano Ronaldo|215|010o1c1n1p
+Diego Maradona|176|05090d14
+Neymar|160|051b1k
+Zinedine Zidane|147|011n
+David Beckham|140|020o0w1j1k1n
+Kylian Mbappé|134|1a1k1n
 Johan Cruyff|128|05131e
-Ronaldo|124|0203050g1n
+Ronaldo|125|0203050g1n
 Zlatan Ibrahimović|120|010203050o1e1j1k
 Franz Beckenbauer|116|0j0s
-Luis Suárez|114|050a1e1g1o
-Ronaldinho|114|02051k
+Ronaldinho|115|02051k
+Gianluigi Buffon|114|011k
+Luis Suárez|113|050a1e1g1o
 Luka Modrić|113|020w1n
-Gianluigi Buffon|112|011k
-Karim Benzema|107|001b1n1s
-Mesut Özil|106|0m191l1m1n1q
+Karim Benzema|108|001b1n1s
+Mesut Özil|107|0m191l1m1n1q
+Mohamed Salah|106|070c0k1g1h
 Robert Lewandowski|106|050j0p
 Frank Lampard|104|0k0q0y
-Mohamed Salah|104|070c0k1g1h
-Thierry Henry|103|01050m1a
+Thierry Henry|104|01050m1a
+Iker Casillas|101|0x1n
 Miroslav Klose|101|040j19
 Wayne Rooney|101|0f0o
 Antoine Griezmann|100|050a0b
-Iker Casillas|100|0x1n
 Kaká|100|021n
 Erling Haaland|99|0p0q
 Manuel Neuer|99|0j1q
@@ -33,70 +33,70 @@ Steven Gerrard|97|1g1j
 Josep Guardiola|95|050c
 Gareth Bale|94|0w1n
 George Weah|94|020k0q101a1k
+Kevin De Bruyne|94|090k0q0u19
 Arjen Robben|93|0g0j0k1n
 Eden Hazard|93|0k111n
-Kevin De Bruyne|93|090k0q0u19
 Paul Pogba|93|010o1a
 Didier Drogba|92|0k101d
-Gerard Piqué|92|050o
+Fernando Torres|92|020a0k1g
+Mario Balotelli|92|02030q101g
 Sadio Mané|92|0j1g1p
-Fernando Torres|91|020a0k1g
+Gerard Piqué|91|050o
 James Rodríguez|91|0f0j0x151a1n
-Mario Balotelli|91|02030q101g
 Roberto Baggio|91|01020307
 Samuel Eto'o|91|03050f0k1n
-Sergio Ramos|91|0d1k1n
 Alfredo Di Stéfano|90|0l141n
+Carlo Ancelotti|90|020c
 Lukas Podolski|90|030j0m1d
 Sergio Agüero|90|050a0q
-Carlo Ancelotti|89|020c
+Sergio Ramos|90|0d1k1n
 Franck Ribéry|89|070j101d
 Gary Lineker|89|050f0w
 Marco van Basten|89|021e
 Olivier Giroud|89|020k0m11
 Romelu Lukaku|89|03090c0f0k0o1f1m
 Andriy Shevchenko|88|020k
+Marcus Rashford|88|050o0r
 Ryan Giggs|88|0o0q
 Thibaut Courtois|88|0a0k1n
 Diego Forlán|87|030a0h0o
-Marcus Rashford|87|050o0r
-Ousmane Dembélé|87|050p1k
+Xabi Alonso|87|0b0j1g1n
 Andrea Pirlo|86|010203
-Xabi Alonso|86|0b0j1g1n
+Ousmane Dembélé|86|050p1k
 Cesc Fàbregas|85|050k0m1a
+Daniel Alves|85|01050d1k
 David Villa|85|050a0e
 Edinson Cavani|85|090e0o141k
 Lothar Matthäus|85|030j
 Toni Kroos|85|0j0v1n
 Ángel Di María|85|010o0z1k1n
-Daniel Alves|84|01050d1k
 Fabio Cannavaro|84|0103091n
 Hugo Lloris|84|000w
-Roberto Carlos|84|031m1n
 Michael Ballack|83|0j0k0v
 Raúl González Blanco|83|1n1q
-Sergio Busquets|82|051o
-David de Gea|81|070a0o
-Ivan Rakitić|81|050d1q
+Roberto Carlos|83|031m1n
+David de Gea|82|070a0o
+Jude Bellingham|81|0p1n
+Sergio Busquets|81|051o
+Casemiro|80|0o0x1n1o
+Ivan Rakitić|80|050d1q
 John Terry|80|0k0r0y
-Jordi Alba|80|050e1o
-Jude Bellingham|80|0p1n
 Luís Figo|80|03051c1n
 Marcelo Vieira|80|151n
 Michael Owen|80|0o0t1g1n
+Paulo Dybala|80|010c
 Romário|80|050e0g1e
 Éric Cantona|80|0o10
-Casemiro|79|0o0x1n1o
+Jordi Alba|79|050e1o
 Jérôme Boateng|79|000j0q0s
-Paulo Dybala|79|010c
 Rivaldo|79|020515
+Son Heung-min|79|0s0v0w
 Didier Deschamps|78|010e0k10
-Edwin van der Sar|78|01050o1e
+Edwin van der Sar|78|010o1e
 Hernán Crespo|78|0203040k0l
 Marco Reus|78|0p1j
 Nemanja Vidić|78|030o
 Raphaël Varane|78|0o1n
-Son Heung-min|78|0s0v0w
 Dennis Bergkamp|77|030m1e
 Jordan Henderson|77|0k1e1g
 Jürgen Klinsmann|77|030j0w1a
@@ -109,6 +109,7 @@ Bastian Schweinsteiger|76|0j0o
 Carlos Tévez|76|010o0q0y14
 David Silva|76|0b0e0q
 Diego Godín|76|030a0h
+Gonzalo Higuaín|76|0102090k0l1n1o
 Mario Mandžukić|76|01020a0j0u
 Pepe|76|0x161n
 Philippe Coutinho|76|03050j0r1g
@@ -116,66 +117,65 @@ Raheem Sterling|76|0k0m0q131g
 Ruud van Nistelrooy|76|0g0o0s1n
 Sami Khedira|76|011n
 Yaya Touré|76|050q151a
-Gonzalo Higuaín|75|0102090k0l1n1o
 Mats Hummels|75|0c0j0p
 Pepe Reina|75|020405090h0j0r1g
 Petr Čech|75|0k0m
+Rio Ferdinand|75|0o0y
+Rodri|75|050a0h0q
 Ruud Gullit|75|020g0k13
+Thiago Silva|75|020k0x1k
 Achraf Hakimi|74|030p1k1n
 Alexis Sánchez|74|03050d0l0m0o10
 Alisson Becker|74|0c1g
 Henrikh Mkhitaryan|74|030c0m0o0p18
-Javier Mascherano|74|050l0y1g
 Juan Mata|74|0e0k0o1d
 Lilian Thuram|74|01051a
 Nani|74|040e0o1c1m
-Rio Ferdinand|74|0o0y
-Rodri|74|050a0h0q
 Virgil van Dijk|74|121g
 Víctor Valdés|74|050o
+Ashley Cole|73|0c0k0m1j
 David Luiz|73|0k0m0z1k
 Diego Costa|73|0a0k
+Diogo Jota|73|0a0x1g
 Giorgio Chiellini|73|01070c
+Javier Mascherano|73|050l0y1g
 Kevin Keegan|73|0s0t1g
+Patrick Vieira|73|0102030m0q
 Pierre-Emerick Aubameyang|73|02050k0m0p10111a
-Thiago Silva|73|020k0x1k
 Aaron Ramsey|72|010m0n
 Arda Turan|72|050a1d1l
-Ashley Cole|72|0c0k0m1j
-Diogo Jota|72|0a0x1g
 Hidetoshi Nakata|72|070c
 Ivan Perišić|72|030g0j0p0u0w1r
 Keylor Navas|72|1k1n
 Mario Gómez|72|070j0u16
-Patrick Vieira|72|0102030m0q
 Wojciech Szczęsny|72|01050c0m
 Andrey Arshavin|71|0m17
+Bruno Fernandes|71|0o1c
 Emmanuel Adebayor|71|0m0q0w1a1l1n
 Hristo Stoichkov|71|051p
+Leonardo Bonucci|71|0102031m
 Paolo Rossi|71|0102
 Xherdan Shaqiri|71|00030j1g
 Álvaro Arbeloa|71|0y1g1n
+Álvaro Morata|71|01020a0k1d1n
+André Schürrle|70|0k0p0u0v
 Ashley Young|70|030f0o0r
 Dani Carvajal|70|0v1n
 David Trezeguet|70|010l1a
 Deco|70|050k0x0z
 Frank Rijkaard|70|021c1e
 Klaas-Jan Huntelaar|70|020g1e1n1q
-Leonardo Bonucci|70|0102031m
-Marc-André ter Stegen|70|051e
 Mario Kempes|70|0e0l
+Michael Carrick|70|0o0w0y
 Michael Laudrup|70|0104051e1n
+Mikel Arteta|70|050b0f0m0n1k
 Nicolas Anelka|70|010k0m0q1g1k1m1n
-Álvaro Morata|70|01020a0k1d1n
-André Schürrle|69|0k0p0u0v
-Bruno Fernandes|69|0o1c
 Christian Eriksen|69|030o0u0w1e
 Edin Džeko|69|03070c0q0u1m1q
 Gabriel Batistuta|69|03070c0l14
 Javier Hernández|69|0d0o0v0y1j1n
+Marc-André ter Stegen|69|051e
 Memphis Depay|69|00050a0g0o
-Michael Carrick|69|0o0w0y
-Mikel Arteta|69|050b0f0m0n1k
 Patrice Evra|69|010o0y101a1k
 Ronald Koeman|69|050g131e
 Shinji Kagawa|69|0o0p16
@@ -188,6 +188,7 @@ Park Ji-Sung|68|0g0o
 Raúl Albiol|68|090e0h1n
 Salvatore Schillaci|68|0103
 Samuel Umtiti|68|000511
+Vincent Kompany|68|0q0s1f
 Dejan Lovren|67|00171g
 Diego Simeone|67|03040a0d
 Filippo Inzaghi|67|010206
@@ -197,25 +198,27 @@ Giuseppe Meazza|67|01020306
 Hulk|67|0x17
 Jens Lehmann|67|020m0p1q
 Julian Draxler|67|0u0z1k1q
+Kai Havertz|67|0k0m0v
 Mikel John Obi|67|0k1h
 Per Mertesacker|67|0m19
 Radamel Falcao|67|0a0k0l0o0x1a1d
 Rafael van der Vaart|67|0i0s0w1e1n
 Takumi Minamino|67|1a1g
 Theo Walcott|67|0f0m
-Vincent Kompany|67|0q0s1f
 Yūto Nagatomo|67|03101d
+Ansu Fati|66|051a
 Antonio Rüdiger|66|0c0k0p1n
 Clarence Seedorf|66|02031e1n
 César Azpilicueta|66|0a0d0k10
 Davor Šuker|66|0d0m0y1n
 Dirk Kuyt|66|131g1m
-Isco|66|0d0e0i1n
-Kai Havertz|66|0k0m0v
+Fredrik Ljungberg|66|0m0y12
+Gianluigi Donnarumma|66|020q1k
 Khvicha Kvaratskhelia|66|091k
+Michael Essien|66|00020k1n
+Samir Nasri|66|0d0m0q0y101f
 İlkay Gündoğan|66|050p0q1d
 Alberto Gilardino|65|0207
-Ansu Fati|65|051a
 Antonio Valencia|65|0h0o
 Arda Güler|65|1m1n
 Bebeto|65|0d1s
@@ -227,17 +230,17 @@ Dele Alli|65|0f0w16
 Divock Origi|65|020u111g
 Fábio Coentrão|65|0z1a1c1n
 Gennaro Gattuso|65|020n
-Gianluigi Donnarumma|65|020q1k
+Isco|65|0d0e0i1n
 Jesús Navas|65|0d0q
+Julián Álvarez|65|0a0l0q
 Karl-Heinz Rummenigge|65|030j
 Marek Hamšík|65|091h
 Mauro Icardi|65|03051d1k
-Michael Essien|65|00020k1n
+Michael Olise|65|0j0k0m0q
 Pavel Nedvěd|65|0104
 Peter Schmeichel|65|0o0q0r1c
 Ricardo Carvalho|65|0k0x1a1n
 Ricardo Quaresma|65|03050k0x161c
-Samir Nasri|65|0d0m0q0y101f
 Shkodran Mustafi|65|0e0f0m1q
 Thiago Alcántara|65|050j1g
 Aleksandr Kerzhakov|64|0d17
@@ -245,18 +248,16 @@ Bacary Sagna|64|0m0q
 Bruno Alves|64|0n0x171m
 Daniele De Rossi|64|0c14
 Danny Welbeck|64|0k0m0o
-Fredrik Ljungberg|64|0m0y12
 Joe Hart|64|0q0w0y12
-Julián Álvarez|64|0a0l0q
 Júlio César Soares Espíndola|64|030z
 Kasper Schmeichel|64|0q121f
 Martin Ødegaard|64|0b0m1n
-Mateo Kovačić|64|030k0q1n
 Robbie Keane|64|030r0w0y121g1j
 Santi Cazorla|64|0h0m
 Sergio Romero|64|0o141a
 Thomas Vermaelen|64|050c0m1e
 Trent Alexander-Arnold|64|1g1n
+Willian|64|0k0m1518
 Bernardo Silva|63|0q0z1a1n
 Ciro Immobile|63|01040d0p16
 Denis Cheryshev|63|0d0e0h1n
@@ -269,13 +270,13 @@ Kyle Walker|63|020q0r0w
 Leonardo Nascimento de Araújo|63|020e1k
 Leroy Sané|63|0j0q1d1q
 Marcel Desailly|63|020k10
+Mateo Kovačić|63|030k0q1n
 Maya Yoshida|63|1j1q
 Nicklas Bendtner|63|010m0u
 Paul Breitner|63|0j1n
 Roy Keane|63|0o12
 Timo Werner|63|0k0w
 Toby Alderweireld|63|0a0w1e
-Willian|63|0k0m1518
 Alessandro Nesta|62|0204
 Axel Witsel|62|0a0p0z17
 Benjamin Pavard|62|030j1011
@@ -286,44 +287,46 @@ Granit Xhaka|62|0m0v
 Jack Wilshere|62|0m0y
 Jan Vertonghen|62|0w0z1e1f
 João Félix|62|02050a0k0x0z1p
+Kepa Arrizabalaga|62|080k0m1n
 Lucas Vázquez|62|0v1n
 Marouane Fellaini|62|0f0o
 Maxi Rodríguez|62|0a1g
 Nicolás Otamendi|62|0e0l0q0x0z
+Patrick Kluivert|62|02050e0g0t111e
 Rudi Völler|62|0c0v1019
 Tomáš Rosický|62|0m0p
 Adrien Rabiot|61|0102101k
 Alexander Isak|61|0b0p0t1g
 Alexandre Pato|61|020h0k
 Andreas Brehme|61|030j
+Blaise Matuidi|61|011k1o
 Chris Smalling|61|0c0o0x
 Claudio Marchisio|61|0117
 Dimitri Payet|61|0y1011
 Emre Can|61|010j0p0v1g
 Fernando Llorente|61|0108090d0w
+Frenkie de Jong|61|051e
 Hakim Ziyech|61|0k1d1e
 Jadon Sancho|61|0k0o0p0q0r
 John Stones|61|030f0q
+Juan Román Riquelme|61|050h14
 Kenny Dalglish|61|121g
-Kepa Arrizabalaga|61|080k0m1n
 Kolo Touré|61|0m0q121g
-Michael Olise|61|0j0k0m0q
 Rafael Leão|61|02111c1d
+Raphinha|61|051c
 Richarlison|61|0f0w
 Thiago Motta|61|03050a1k
 Adil Rami|60|020d0e10111m
 Aleksandar Mitrović|60|0t1b1f
 Andrea Barzagli|60|010u
 Benedikt Höwedes|60|011q
-Blaise Matuidi|60|011k1o
 Bojan Krkić|60|02050c1e
 Fabio Capello|60|01020c
 Federico Chiesa|60|01071g
-Frenkie de Jong|60|051e
+Gabriel Jesus|60|050m0q
 Gary Cahill|60|0k0r
 Giovanni van Bronckhorst|60|050m0n13
 Ibrahim Afellay|60|050g151q
-Juan Román Riquelme|60|050h14
 Luis Díaz|60|0j0x1g
 Marco Asensio|60|0r1k1m1n
 Marco Materazzi|60|03040f
@@ -331,7 +334,6 @@ Marcos Rojo|60|0o141c
 Mark van Bommel|60|02050g0j
 Pedro Rodríguez Ledesma|60|04050c0k
 Rafael Márquez|60|051a
-Raphinha|60|051c
 Rui Patrício|60|060c1c
 Sulley Muntari|60|02031s
 Victor Osimhen|60|090u111d
@@ -346,7 +348,6 @@ Daniel Sturridge|59|0k0q0r1g1h
 Enner Valencia|59|0f0y141m
 Enzo Fernández|59|0k0l0q0z
 Florent Malouda|59|000k1h
-Gabriel Jesus|59|050m0q
 Hakan Çalhanoğlu|59|02030s0v
 Hakan Şükür|59|031d1i
 Henrik Larsson|59|050o1213
@@ -357,14 +358,16 @@ João Moutinho|59|0x1a1c
 Kingsley Coman|59|010j1k1p
 Landon Donovan|59|0f0j0v1j
 Laurent Blanc|59|0305090o10
+Luis Aragonés|59|0a0i1n
 Maicon|59|030c0q1a
 Marc Cucurella|59|050k1n
 Milan Baroš|59|000r1d1g
-Patrick Kluivert|59|02050e0g0t111e
 Paul Gascoigne|59|040f0n0t0w
 Raul Meireles|59|0k0x1g1m
 Robert Pires|59|0h0m0r10
+Sergi Roberto|59|051j
 Stephan El Shaarawy|59|020c1a
+Tim Howard|59|0f0o
 Vedran Ćorluka|59|0q0v0w
 Adriano Leite Ribeiro|58|03070c
 Aurélien Tchouaméni|58|1a1n
@@ -378,19 +381,14 @@ Ivica Olić|58|0j0s0u
 Jari Litmanen|58|051e1g
 Jermain Defoe|58|0n0w0y
 Jules Koundé|58|050d
-Lucas Digne|58|050c0f0r111k
-Lucas Hernández|58|0a0j141k
-Luis Aragonés|58|0a0i1n
+Lucas Hernández|58|0a0j1k
 Martín Demichelis|58|0a0j0l0q
 Matthijs de Ligt|58|010j0o1e
 Nuri Şahin|58|0p13191g1n
-Paulinho|58|050w
 Rui Costa|58|02070z
 Ryan Babel|58|161d1e1g
 Serge Gnabry|58|0j0m19
-Sergi Roberto|58|051j
 Takefusa Kubo|58|050b0h1n
-Tim Howard|58|0f0o
 Viktor Gyökeres|58|0m1c
 William Gallas|58|0k0m0w10
 Yuri Zhirkov|58|0k17
@@ -408,6 +406,7 @@ Filipe Luís Kasmirski|57|0a0k1e
 Florian Wirtz|57|0v1g
 Georginio Wijnaldum|57|0c0g0t131g1k1s
 Ibrahima Konaté|57|1g1n
+Javier Saviola|57|050d0l0z151a1n
 Jean-Pierre Papin|57|020j101r
 Jesse Lingard|57|0o0y
 John Arne Riise|57|0c1a1g
@@ -415,12 +414,14 @@ Jorginho|57|0j0v
 Jun'ichi Inamoto|57|0m1d
 Leon Goretzka|57|0j0r1q
 Luca Toni|57|01070c0j
+Lucas Digne|57|050c0f0r111k
 Marko Arnautović|57|030y19
 Mason Mount|57|0k0o
 Mikel Merino|57|0b0m0p0t
 Miralem Pjanić|57|0001050c16
 Nacho Monreal|57|0b0m
 Omar Sívori|57|01090l
+Paulinho|57|050w
 Peter Crouch|57|0r0w1g
 Renato Sanches|57|0c0j0z111k
 Salomon Kalou|57|0k1113
@@ -441,7 +442,6 @@ Holger Badstuber|56|0j1q
 Héctor Bellerín|56|050i0m1c
 Jasper Cillessen|56|050e1e
 Javi Martínez|56|080j
-Javier Saviola|56|050d0l0z151a1n
 Juan Cuadrado|56|010306070k
 Juan Sebastián Verón|56|03040k0o14
 Lionel Scaloni|56|04060y
@@ -459,6 +459,7 @@ Yann Sommer|56|030j1r
 Youri Djorkaeff|56|031a1k
 Youri Tielemans|56|0o0r1a1f
 Łukasz Fabiański|56|0m0y
+Aaron Lennon|55|0f0w
 Alexandre Lacazette|55|000m
 Ander Herrera|55|080o141k
 Andrew Robertson|55|0w1g
@@ -499,11 +500,11 @@ Sokratis Papastathopoulos|55|020i0m0p1519
 Stefan de Vrij|55|030413
 Stephan Lichtsteiner|55|01040m11
 Thomas Meunier|55|0p111h1k1r
+Vincent Aboubakar|55|0x161p
 Yannick Carrasco|55|0a1a
 Yassine Bounou|55|0a0d1b
 Éder Militão|55|0x1n
 Éver Banega|55|030a0d0e14
-Aaron Lennon|54|0f0w
 Alessandro Florenzi|54|020c0e1k
 André Onana|54|03050o1e1h
 Aymeric Laporte|54|080q1p
@@ -524,31 +525,38 @@ Hamit Altıntop|54|0j1d1n1q
 Hernanes|54|010304
 Javier Pastore|54|0c1k
 Johan Neeskens|54|051e
+Jonathan Tah|54|0j0s0v
 Jorginho|54|090k0m
+Jérémy Toulalan|54|001a
 Kalidou Koulibaly|54|090k1b
+Lisandro Martínez|54|0o1e
+Manuel Locatelli|54|0102
+Marcos Llorente|54|0a1n
 Martín Cáceres|54|010405070d0h1j
+Matteo Darmian|54|02030o
 Medhi Benatia|54|010c0j10
 Moussa Sissoko|54|0t0w
 Nigel de Jong|54|020q0s1d1e1j
 Niko Kovač|54|0j0s0v
 Norberto Murara Neto|54|0105070e0m
 Nuno Mendes|54|1c1k
-Nélson Semedo|54|050z1m
 Pablo Zabaleta|54|0q0y
 Paulo Futre|54|020a0x0y0z101c
 Philippe Mexès|54|020c
+Radja Nainggolan|54|030c
 Rafael Pereira da Silva|54|000o1l
 Riccardo Montolivo|54|020607
 Robert Enke|54|050z1m
 Rodrigo de Paul|54|0a0e1o
 Ryo Miyaichi|54|0m13
+Scott McTominay|54|090o
 Teddy Sheringham|54|0o0w0y
 Victor Moses|54|030k0y1g1m
-Vincent Aboubakar|54|0x161p
 Adrian Mutu|53|0103070k
 Anderson Luís de Abreu Oliveira|53|070o0x
 Andriy Yarmolenko|53|0p0y
 Andy Carroll|53|0t0y1g
+Anthony Gordon|53|050f0t
 Breel Embolo|53|1a1q
 Carlos Marchena|53|0d0e0h0z
 Darwin Núñez|53|0z1b1g
@@ -563,31 +571,25 @@ Gaël Clichy|53|0m0q1l
 Gunnar Nordahl|53|020c
 Hélder Postiga|53|040e0w0x1c
 Ian Rush|53|010t1g
-Jonathan Tah|53|0j0s0v
 Jordan Ayew|53|0r10
 Julio Salinas|53|05080a
-Jérémy Toulalan|53|001a
+Jérémy Ménez|53|020c1a1k
 Kieran Gibbs|53|0m1o
-Lisandro Martínez|53|0o1e
 Luuk de Jong|53|050d0g0t0x
 Manuel Akanji|53|030p0q
-Manuel Locatelli|53|0102
-Marcos Llorente|53|0a1n
 Mathieu Valbuena|53|0010151m
-Matteo Darmian|53|02030o
 Matthias Sammer|53|030p
 Naohiro Takahara|53|0s14
 Nwankwo Kanu|53|030m1e
+Nélson Semedo|53|050z1m
 Obafemi Martins|53|030t0u
 Oleksandr Zinchenko|53|0g0m0q181e
-Radja Nainggolan|53|030c
 Raphaël Guerreiro|53|0j0p
 Ricardo Rodríguez|53|020g0i0u
 Roberto Ayala|53|02090e0h0l
 Rodrigo Bentancur|53|010w14
 Rúben Dias|53|0q0z
 Salvatore Sirigu|53|07090d1k
-Scott McTominay|53|090o
 Sead Kolašinac|53|060m101q
 Seydou Doumbia|53|0c0t1c
 Sol Campbell|53|0m0t0w0y
@@ -607,7 +609,6 @@ Aliaksandr Hleb|52|050m0u
 Alpay Özalan|52|0r161m
 Anatolii Tymoshchuk|52|0j1718
 Andy Cole|52|0m0o0q0t
-Anthony Gordon|52|050f0t
 Avraam Papadopoulos|52|151h
 Ayase Ueda|52|1113
 Burak Yılmaz|52|11161d1h1m
@@ -621,7 +622,8 @@ Gary Medel|52|030d1416
 Gianfranco Zola|52|090k
 Guti|52|161n
 Jerzy Dudek|52|131g1n
-Jérémy Ménez|52|020c1a1k
+Joey Barton|52|0f0n0q0t10
+José Salomón Rondón|52|0f0l0t17
 Jô|52|0f0q1d
 Lucas Biglia|52|02041f1l
 Lucas Moura|52|0w1k
@@ -635,6 +637,7 @@ Michy Batshuayi|52|0e0k0p10161d1m
 Niclas Füllkrug|52|020p0y19
 Niklas Süle|52|0j0p
 Nikola Kalinić|52|02070a0c
+Pablo Aimar|52|0e0l0z
 Pablo Sarabia|52|0d1c1k1n
 Paco Alcácer|52|050e0h0p
 Paulo Wanchope|52|0q0y
@@ -642,6 +645,7 @@ Philippe Senderos|52|020e0f0m0n0r
 Raúl Jiménez|52|0a0z
 Rodrigo Palacio|52|0314
 Ronald Araújo|52|051g
+Ryan Gravenberch|52|0j1e1g
 Sami Hyypiä|52|0v1g
 Seydou Keita|52|050c0d0e10
 Siniša Mihajlović|52|03040c
@@ -654,7 +658,7 @@ Yerry Mina|52|05070f
 Šime Vrsaljko|52|030a15
 Alberto Moreno|51|0d0h1g
 Alcides Ghiggia|51|020c
-André Gomes|51|050e0f0z11
+Alexander Sørloth|51|0a0b0h1h
 André Silva|51|020b0d0x19
 Andrés Guardado|51|0e0g0i0v
 Angelos Charisteas|51|0v13191e1p1q
@@ -664,16 +668,15 @@ Claudio Caniggia|51|060c0l0n0z14
 Corentin Tolisso|51|000j
 Daniel Güiza|51|051m
 Davide Astori|51|02070c
+Demetrio Albertini|51|020405060a
 Fabio Grosso|51|000103
 Ferland Mendy|51|001n
 Hugo Sánchez|51|0a1n
 Idrissa Gueye|51|0f0r111k
 Ivan Strinić|51|0209
 Jay-Jay Okocha|51|1k1m
-Joey Barton|51|0f0n0q0t10
 Jon Andoni Goikoetxea|51|05080b
 José Callejón|51|07091n
-José Salomón Rondón|51|0f0l0t17
 Juan Francisco Torres|51|0a1n
 Jürgen Kohler|51|010j0p
 Khalid Boulahrouz|51|0d0k0s131c
@@ -687,18 +690,18 @@ Manu Trigueros|51|050h
 Marc Overmars|51|050m1e
 Marcell Jansen|51|0j0s
 Massimo Ambrosini|51|02070c
+Matheus Cunha|51|0a0o
 Mike Maignan|51|02111k
 Nabil Fekir|51|000i
 Nacer Chadli|51|0w1a1f1l
+Noni Madueke|51|0g0k0l0m0w
 Oliver Bierhoff|51|020s1a
 Ollie Watkins|51|0r1b
-Pablo Aimar|51|0e0l0z
 Patrik Schick|51|0c0v
 Phillip Cocu|51|050g
 Piotr Zieliński|51|0309
 Rayan Cherki|51|000q
 Robert Green|51|0k0y
-Ryan Gravenberch|51|0j1e1g
 Sardar Azmoun|51|0c0v17
 Saúl Ñíguez|51|0a0d0k
 Stevan Jovetić|51|03070d0q151a
@@ -709,20 +712,20 @@ Victor Lindelöf|51|0o0r0z
 Yohan Cabaye|51|0t111k
 Abou Diaby|50|0m101k
 Alex Sandro|50|010x
-Alexander Sørloth|50|0a0b0h1h
 Alphonse Areola|50|0h0y1k1n
 Andrea Belotti|50|070c0z
+André Gomes|50|050e0f0z11
 Ante Rebić|50|020716
 Antonio Candreva|50|010304
 Artur Boruc|50|0712
+Charles De Ketelaere|50|02061r
 Christian Karembeu|50|151n
-Demetrio Albertini|50|020405060a
-Denis Suárez|50|050d0h0m0q
 Diego Lugano|50|1k1m
 Dwight Yorke|50|0o0r
 Edmundo|50|0709
 Emerson|50|01020c0v1n
 Enzo Francescoli|50|0l10
+Eren Derdiyok|50|0v1d
 Eric García|50|050q
 Gabriel Heinze|50|0c0o101c1k1n
 Goran Pandev|50|0304091d
@@ -731,12 +734,13 @@ Jan Koller|50|0p1a1f
 Joseph Yobo|50|0f101m
 Joël Matip|50|1g1q
 Julian Brandt|50|0p0v1e
+Jérémy Doku|50|0q1f
 Leonardo Spinazzola|50|0106090c
 Luis Muriel|50|06070d
 Luis Suárez|50|0305
 Marcos Alonso Mendoza|50|05070k1n
 Mark Hughes|50|050f0j0k0o
-Matheus Cunha|50|0a0o
+Michael Bradley|50|0c0r
 Miloš Krasić|50|011m
 Mirko Vučinić|50|010c
 Nathan Aké|50|0k0q1m
@@ -748,12 +752,15 @@ Pedro Troglio|50|040l
 Ramires|50|0k0z
 Richard Witschge|50|051e
 Robert Prosinečki|50|050d1n
+Roberto Donadoni|50|02061s
+Roberto Soldado|50|0e0h0w1m1n
 Robin Gosens|50|0306071q
 Roque Santa Cruz|50|0i0j0q
 Shay Given|50|0q0r0t12
 Silvio Piola|50|0104
 Sofyan Amrabat|50|070i0o131e1m1r
 Steven Pienaar|50|0f0p0w1e
+Stipe Pletikosa|50|0w18
 Sylvain Wiltord|50|000m10
 Thomas Hitzlsperger|50|040f0j0r0u0y
 Thomas Partey|50|0a0h0m
@@ -767,26 +774,27 @@ Asmir Begović|49|020f0k
 Basile Boli|49|0n101a
 Benjamin Mendy|49|0q101a
 Bruno Guimarães|49|000m0t
-Charles De Ketelaere|49|02061r
 Christian Benteke|49|0r1g
 Christopher Nkunku|49|020k1k
 Craig Bellamy|49|0q0t0y121g
 Cristian Chivu|49|030c1e
+Denis Suárez|49|050d0h0m0q
 Diego Benaglio|49|0u1a
 Diogo Dalot|49|020o0x
 Dušan Tadić|49|1e1m
-Eren Derdiyok|49|0v1d
 Esteban Granero|49|0b1n
 Fabian Delph|49|0f0q0r
+Fermín López|49|050i
 Francesco Toldo|49|020307
 Gaetano Scirea|49|0106
 Gaizka Mendieta|49|04050e
 Gerónimo Rulli|49|0b0h0q101e
 Grzegorz Krychowiak|49|0d1k
+Harry Kewell|49|1d1g
 Harry Redknapp|49|0w0y
 Hugo Almeida|49|0x1619
+Juan Alberto Schiaffino|49|020c
 Justin Kluivert|49|0c0e1e
-Jérémy Doku|49|0q1f
 Karim Adeyemi|49|050p
 Kelechi Iheanacho|49|0d0q121i
 Kevin Großkreutz|49|0p1d
@@ -800,25 +808,23 @@ Moise Kean|49|01070f1k
 Morgan De Sanctis|49|01090c0d1a1d
 Nahuel Molina|49|0a0c14
 Nicolás Tagliafico|49|001e
-Noni Madueke|49|0g0k0m0w
 Paolo Guerrero|49|0j0s
 Rafinha|49|0j151q
 Randal Kolo Muani|49|010w1k
 Raymond Domenech|49|001k
-Roberto Donadoni|49|02061s
-Roberto Soldado|49|0e0h0w1m1n
 Scott Parker|49|0k0t0w0y
 Sergej Milinković-Savić|49|041b1c
 Sergiño Dest|49|02050g1e
 Simone Inzaghi|49|0406
 Simone Pepe|49|010c
+Sofiane Feghouli|49|0e0y1d
 Stewart Downing|49|0r0y1g
-Stipe Pletikosa|49|0w18
 Valon Behrami|49|0407090s0y
 Vasilis Torosidis|49|0c15
 Wilfried Bony|49|0q1s
 Wissam Ben Yedder|49|0d1a
 Xavi Simons|49|050g0w1k
+Abédi Pelé|48|001011
 Andoni Zubizarreta|48|05080b0e
 Antony|48|0i0o1e
 Ariel Ortega|48|0e0l1m
@@ -836,20 +842,19 @@ Eduardo Vargas|48|090e0f
 Eduardo dos Reis Carvalho|48|0k0z1l
 Endrick Felipe|48|001n
 Exequiel Palacios|48|0l0v
-Fermín López|48|050i
 Fernando Morientes|48|0e101a1g1n
 Florian Thauvin|48|0t1011
 Giampaolo Pazzini|48|02030607
 Gregory van der Wiel|48|1e1k1m
-Harry Kewell|48|1d1g
+Jaap Stam|48|02040g0o1e
 Jon Dahl Tomasson|48|020h0t13
 Joselu|48|0t1n
 José Manuel Pinto|48|050i
 João Neves|48|0z1k
-Juan Alberto Schiaffino|48|020c
 Karel Poborský|48|040o0z
 Lorik Cana|48|04101d1k
 Lucas Leiva|48|041g
+Luis de la Fuente|48|080d
 Malo Gusto|48|000k
 Mamadou Sakho|48|1g1k
 Marc Guéhi|48|0k0q
@@ -860,24 +865,23 @@ Mark Viduka|48|0t12
 Martín Zubimendi|48|0b0m
 Mason Greenwood|48|0o101m
 Mateja Kežman|48|0a0g0k171k1m
-Michael Bradley|48|0c0r
+Mathieu Flamini|48|020m10
+Naby Keïta|48|191g
 Nicolas Pépé|48|0h0m111h
 Nikola Vlašić|48|0f0y
 Nuno Gomes|48|070z
 Oleg Salenko|48|0e0n17
 Olof Mellberg|48|010h0r15
 Phil Neville|48|0f0o
-Rafael Alcántara|48|03050b1k
 Roberto Di Matteo|48|040k
 Shaun Wright-Phillips|48|0k0q
 Simone Perrotta|48|010c
 Simão Sabrosa|48|050a0z161c
-Sofiane Feghouli|48|0e0y1d
 Sébastien Haller|48|0p0y1e
 Tiago Mendes|48|00010a0k0z
 Tim Krul|48|0t1e
 Valdo Filho|48|0z1k
-Abédi Pelé|47|001011
+Yossi Benayoun|48|0k0m0y1e1g
 Adriano Correia Claro|47|050d16
 Aiden McGeady|47|0f12
 Alessio Romagnoli|47|02040c
@@ -893,12 +897,11 @@ Djibril Sidibé|47|0f111a
 Dominik Livaković|47|051m
 Enzo Maresca|47|0102070d15
 Federico Balzaretti|47|01070c
-Gerard Deulofeu|47|02050d0f
+Folarin Balogun|47|0m1a
 Giovani Lo Celso|47|0h0i0w1k
 Gonçalo Ramos|47|020z1k
 Hasan Salihamidžić|47|010j0s0u
 Hirving Lozano|47|090g1j
-Jaap Stam|47|02040g0o1e
 Jimmy Floyd Hasselbaink|47|0a0k
 Joaquín Sánchez|47|070e0i
 José Altafini|47|010209
@@ -908,22 +911,21 @@ Juraj Kucka|47|021h
 Kim Källström|47|000m
 Kwadwo Asamoah|47|0103
 Loïc Rémy|47|000k0t1011
-Luis de la Fuente|47|080d
 Marcelinho Carioca|47|0e1p
 Marek Jankulovski|47|0209
 Marko Pantelić|47|151e1k
 Marko Pjaca|47|01071f1q
 Massimo Oddo|47|0204090j
-Mathieu Flamini|47|020m10
 Matthew Upson|47|0m0y
 Mattéo Guendouzi|47|040m101k1m
 Maximiliano Pereira|47|0x0z
 Miranda|47|030a
 Mychajlo Mudryk|47|0k0w18
-Naby Keïta|47|191g
 Nolito|47|050d0q0z
+Rafael Alcántara|47|03050b1k
 Rodrigo Moreno Machado|47|0e0z1n
 Roy Makaay|47|0j13
+Santiago Cañizares|47|0e1n
 Sergio Canales|47|0b0e0i1n
 Simone Zaza|47|01060e0y
 Suso|47|020d1g
@@ -931,7 +933,6 @@ Thiago Neves|47|0s1b
 Vítor Baía|47|050x
 Willy Caballero|47|0k0q14
 Yevhen Konoplyanka|47|0d181q
-Yossi Benayoun|47|0k0m0y1e1g
 Ángel Correa|47|0a0l
 Édouard Mendy|47|0k10
 Aaron Ramsdale|46|0m0t
@@ -959,10 +960,12 @@ Davy Klaassen|46|030f191e
 Donyell Malen|46|0c0g0m0p0r1e
 Enzo Pérez|46|0e0l0z
 Fabricio Coloccini|46|020a0h0t14
-Folarin Balogun|46|0m1a
+Fernando Redondo|46|021n
 Francisco Conceição|46|010x1c1e
 Fred|46|0o181m
+Gabriel Magalhães|46|0m11
 Gary Speed|46|0f0t
+Gerard Deulofeu|46|02050d0f
 Hugo Campagnaro|46|0309
 Ian Wright|46|0m0y12
 Jesé Rodríguez|46|0i1c1k1n
@@ -975,11 +978,13 @@ Juan Silveira dos Santos|46|0c0v
 Juliano Belletti|46|050h0k
 Kalvin Phillips|46|0q0y
 Kasper Dolberg|46|0d1e1f
+Kenan Yıldız|46|010j
 Kevin Mirallas|46|070f1115
 Lorenzo Staelens|46|1f1r
 Ludovic Giuly|46|00050c1a1k
 Malcom|46|05171b
 Marcelo Salas|46|01040l
+Marco Tardelli|46|0103
 Mario Yepes|46|02060l1k
 Matt Busby|46|0q1g
 Mehdi Taremi|46|030x15
@@ -995,7 +1000,6 @@ Pierre-Emile Højbjerg|46|0j0w101q
 Remo Freuler|46|0615
 Robin Le Normand|46|0a0b
 Salem Al-Dawsari|46|0h1b
-Santiago Cañizares|46|0e1n
 Sebastian Giovinco|46|011b
 Sebastián Abreu|46|0b0l
 Sebastián Coates|46|1c1g
@@ -1004,6 +1008,7 @@ Stefan Effenberg|46|070j0u
 Stefan Savić|46|070a0q1h
 Stephen Appiah|46|011m
 Sébastien Squillaci|46|000d0m1a
+Taye Taiwo|46|02101i
 Thomas Häßler|46|010c0p
 Tim Wiese|46|0v19
 Timothy Weah|46|011011121k
@@ -1018,10 +1023,12 @@ Youssef En-Nesyri|46|0d1m1s
 Alejandro Grimaldo|45|0a0v0z
 Aleksandr Kokorin|45|0717
 Alessandro Bastoni|45|0306
+André-Frank Zambo Anguissa|45|090h10
 Angelo Ogbonna|45|010y
 Antonio Adán|45|0a0i1c1n
 Callum Hudson-Odoi|45|0k0v
 Cenk Tosun|45|0f161m
+Christian Atsu|45|0f0k0t0x
 Cristián Zapata|45|020h
 Damien Duff|45|0k0t
 Emanuele Giaccherini|45|0109
@@ -1029,10 +1036,8 @@ Emerson Palmieri|45|000c0k0y10
 Emmanuel Eboué|45|0m1d
 Eric Bailly|45|0h0o1016
 Federico Fazio|45|0c0d0w
-Fernando Redondo|45|021n
 Filip Kostić|45|010g0s1m
 Frank Lebœuf|45|0k10
-Gabriel Magalhães|45|0m11
 Hans-Jörg Butt|45|0j0s0v0z
 Hayden Foxe|45|0y1e
 Héctor Moreno|45|0b0c0g
@@ -1044,9 +1049,7 @@ John Charles|45|010c
 John van Loen|45|131e1f
 Joris Mathijsen|45|0s13
 Jurriën Timber|45|0m1e
-Kenan Yıldız|45|010j
 Kieran Tierney|45|0b0m12
-Marco Tardelli|45|0103
 Mariano Díaz Mejía|45|000d1n
 Marouane Chamakh|45|0m0y
 Mathew Ryan|45|0b0c0e0m1r
@@ -1056,12 +1059,16 @@ Michael Keane|45|0f0o
 Mikaël Silvestre|45|030m0o19
 Mohammed Kudus|45|0w0y1e
 Munir El Haddadi|45|050d0e
+Nicolas Jackson|45|0h0j0k0r
 Oriol Romeu|45|050e0k
 Paul Ince|45|030o0y1g
 Pavel Horváth|45|1c1d
 Pedro Neto|45|040k
 Pedro Porro|45|050q0w1c
+Piero Hincapié|45|0m0v
 Péter Gulácsi|45|0h1g
+Rade Bogdanović|45|0a19
+Rasmus Højlund|45|06090o
 Raúl García|45|080a
 Ricardo Costa|45|0e0u0x11
 Ricardo Zamora|45|051n
@@ -1071,17 +1078,17 @@ Steven Nzonzi|45|0c0d1d1k
 Stiliyan Petrov|45|0r12
 Sven Bender|45|0p0v
 Sérgio Conceição|45|03040x
-Taye Taiwo|45|02101i
 Tin Jedvaj|45|0c0v
 Tom Heaton|45|0o0r
 William Carvalho|45|0i1c
 Zvjezdan Misimović|45|0j0u1d
+Álex Baena|45|0a0h
 Álvaro Pereira|45|030x
 Adem Ljajić|44|03070c16
 Admir Mehmedi|44|0u0v
+Albert Riera|44|0q151d1g
 Alessandro Diamanti|44|06070y
 Alex Telles|44|030d0o0x1d1p
-André-Frank Zambo Anguissa|44|090h10
 Angelo Peruzzi|44|0103040c
 Anthony Réveillère|44|00090e
 Antonio Nocerino|44|01020y
@@ -1089,7 +1096,6 @@ Ayoze Pérez|44|0h0i0t
 Boudewijn Zenden|44|050g0k101g
 Brad Friedel|44|0r0t0w1d1g
 Bryan Cristante|44|02060c0z
-Christian Atsu|44|0f0k0t0x
 Christian Corrêa Dionisio|44|1d1k
 Conor Gallagher|44|0a0k0w
 Cristian Zaccardo|44|020u
@@ -1102,6 +1108,7 @@ Eliaquim Mangala|44|0e0f0q0x
 Eljero Elia|44|010s13191e1l
 Emir Spahić|44|0d0s0v
 Emre Mor|44|0p151d1m
+Ezri Konsa|44|0m0r
 Fabio Borini|44|020c0k1g
 Felipe Melo|44|0103071d
 Fikayo Tomori|44|020k
@@ -1125,6 +1132,7 @@ Jeremie Frimpong|44|0q0v121g
 John Barnes|44|0t1g
 Joleon Lescott|44|0f0q0r
 Juan Jesus|44|03090c
+Karl Toko Ekambi|44|000h
 Kevin Strootman|44|0c0g10
 Ki Sung-yueng|44|0t12
 Kolbeinn Sigþórsson|44|1d1e
@@ -1139,16 +1147,13 @@ Martín Montoya|44|03050e0i
 Matías Vecino|44|030407
 Maxwell|44|03051e1k
 Michael Rummenigge|44|0j0p
+Morgan Rogers|44|0k0q0r
 Nelson Valdez|44|0e0p1519
-Nicolas Jackson|44|0h0j0k0r
 Nicolás González|44|01070a
 Paolo Di Canio|44|010204090y12
 Papu Gómez|44|060d
 Petr Jiráček|44|0s0u
-Piero Hincapié|44|0m0v
 Predrag Mijatović|44|070e1n
-Rade Bogdanović|44|0a19
-Rasmus Højlund|44|06090o
 Robbie Fowler|44|0q1g
 Robert Kovač|44|010j0p0v
 Ronald de Boer|44|050n1e
@@ -1164,13 +1169,13 @@ Teun Koopmeiners|44|0106
 Thomas Delaney|44|0d0p191f
 Tim Borowski|44|0j19
 Tranquillo Barnetta|44|0v1q
+Vágner Love|44|161a
 Weston McKennie|44|011q
 William Troost-Ekong|44|0w1i
 Younès Belhanda|44|1d1q
-Álex Baena|44|0a0h
+Željko Petrović|44|0d0g
 Aaron Wan-Bissaka|43|0o0r0y
 Alan Smith|43|0o0t
-Albert Riera|43|0q151d1g
 Albin Ekdal|43|010s
 Alen Halilović|43|02050s
 Alexander Manninger|43|01070m1g
@@ -1183,9 +1188,11 @@ Bruno Martins Indi|43|0x13
 Christian Maggio|43|0709
 Clemens Fritz|43|0v19
 Cristian Pavón|43|141j
+Daniele Bonera|43|020h
 David Albelda|43|0e0h
 Dean Huijsen|43|010c1n
 Dedryck Boyata|43|0q121r
+Dejan Kulusevski|43|01060w
 Dennis Rommedahl|43|0g151e
 Didier Zokora|43|0d0w1h
 Edson Braafheid|43|040j12
@@ -1194,7 +1201,6 @@ Elif Elmas|43|06091m
 Elliot Anderson|43|0q0t
 Elseid Hysaj|43|0409
 Euzebiusz Smolarek|43|0p13
-Ezri Konsa|43|0m0r
 Federico Macheda|43|040o
 Gabriel Mercado|43|0d0l
 Gaël Kakuta|43|040d0k
@@ -1215,7 +1221,6 @@ Juan Foyth|43|0h0w
 Juan Musso|43|060a
 Jérémy Mathieu|43|050e1c
 Júlio Baptista|43|0c0d0m1n
-Karl Toko Ekambi|43|000h
 Keita Baldé|43|0304051a
 Kim Min-jae|43|090j1m
 Konstantinos Mitroglou|43|0g0z10151d
@@ -1227,8 +1232,8 @@ Marcos Acuña|43|0d0l141c
 Matteo Pessina|43|0206
 Micah Richards|43|070q0r
 Michal Kadlec|43|0v1m
-Morgan Rogers|43|0k0q0r
 Nayef Aguerd|43|0b0y10
+Nicolas N'Koulou|43|00101a
 Park Chu-young|43|0m1a
 Pat Jennings|43|0f0m0w
 Piotr Trochowski|43|0d0j0s
@@ -1246,10 +1251,8 @@ Senne Lammens|43|0o1r
 Tiemoué Bakayoko|43|02090k1a
 Tomáš Ujfaluši|43|070a0s1d
 Victor Wanyama|43|0w12
-Vágner Love|43|161a
 Zé Roberto|43|0j0s0v1n
 Óscar Cardozo|43|0z151h
-Željko Petrović|43|0d0g
 Achille Emana|42|0e0i1b
 Adrien Silva|42|1a1c
 Alessandro Matri|42|01020407
@@ -1258,6 +1261,7 @@ Alexis Saelemaekers|42|020c1f
 Altay Bayındır|42|0o1m
 André Ooijer|42|0g1e
 Andrés Palop|42|0d0e0h0v
+Bafétimbi Gomis|42|00101b1d
 Carlos Alberto Sánchez Moreno|42|070r0y
 Celestine Babayaro|42|0k0t1f1j
 Cheick Tioté|42|0t1f
@@ -1266,16 +1270,14 @@ Christian Ziege|42|020j0w1g
 Christophe Dugarry|42|020510
 Ciaran Clark|42|0r0t
 Cristian Tello|42|05070i0x
-Daniele Bonera|42|020h
 Dario Šimić|42|02031a
 David Suazo|42|030z
-Dejan Kulusevski|42|01060w
 Dennis Aogo|42|0s1q
 Denílson de Oliveira|42|0i1p
 Diego Laxalt|42|020312
 Diego Llorente|42|0b0c0i1n
 Dino Baggio|42|010304
-Domenico Criscito|42|010317
+Domenico Criscito|42|0117
 Dominic Solanke|42|0k0w1g
 Douglas Luiz|42|010q0r
 Felipe Anderson|42|040x0y
@@ -1283,6 +1285,7 @@ Francisco Trincão|42|051c
 Franco Causio|42|0103
 Fraser Forster|42|0t0w12
 Frédéric Kanouté|42|000d0w0y
+Giovanni Simeone|42|07090l
 Gonzalo Castro|42|0p0v
 Gökhan İnler|42|09161l
 Heiko Westermann|42|0i0s1e1q
@@ -1290,6 +1293,7 @@ Heurelho Gomes|42|0g0w
 Hugo Ekitike|42|1g1k
 Héctor Herrera|42|0a0x
 Javier Clemente|42|080i
+Jean Makoun|42|000r1115
 Jeison Murillo|42|03050e
 John Guidetti|42|0q1213
 Jordi Cruyff|42|050o1e
@@ -1303,23 +1307,23 @@ Luis García|42|050a1g
 Manuel Fernandes|42|0e0f0z16
 Marat Izmailov|42|0x1c
 Marc Janko|42|0x1h
+Marc-Vivien Foé|42|000q0y
 Mario Lemina|42|01101d
 Mark Bowen|42|0w0y
 Marko Livaja|42|0306
 Martín Palermo|42|0h0i14
 Miklós Fehér|42|0x0z
 Nicky Butt|42|0o0t
-Nicolas N'Koulou|42|00101a
 Oscar Ruggeri|42|0l141n
 Pablo Armero|42|02090y
 Pau Torres|42|0h0r
 Raimundo Orsi|42|0114
 Rob Rensenbrink|42|1f1r
-Roberto Pereyra|42|01030l
+Roberto Pereyra|42|010l
 Rúben Neves|42|0x1b
 Santiago Arias|42|0a0g0v1c
 Serge Aurier|42|0h0w1d1k
-Sergio Reguilón|42|0a0d0o0w141n1o
+Sergio Reguilón|42|0a0d0o0w1n1o
 Steve McManaman|42|0q1g1n
 Sylvinho|42|050m0q
 Teófilo Gutiérrez|42|0l1c1h
@@ -1333,7 +1337,6 @@ Alan Ball|41|0f0m
 Alou Diarra|41|000j0n0y101g
 André Carrillo|41|0z1b1c
 Aziz Behich|41|0g1i1l1p
-Bafétimbi Gomis|41|00101b1d
 Balázs Dzsudzsák|41|0g1i
 Bas Dost|41|0u1c1r
 Benjamin Henrichs|41|0v1a
@@ -1343,6 +1346,7 @@ Carles Aleñá|41|050i
 Curtis Jones|41|031g
 Cyle Larin|41|13161r
 Daniel Wass|41|0a0e0z
+Daniele Rugani|41|01071e
 Daryl Janmaat|41|0t13
 David Ginola|41|0f0r0t0w1k
 David Neres|41|090z181e
@@ -1355,6 +1359,7 @@ Duje Ćaleta-Car|41|000b10
 Duván Zapata|41|0609
 Eduardo Salvio|41|0a0z14
 Eldor Shomurodov|41|0c1l
+Felix Nmecha|41|0p0q0u
 Francesco Acerbi|41|020304
 Francis Coquelin|41|0e0h0m
 Fábio Aurélio|41|0e1g
@@ -1363,23 +1368,21 @@ Gelson Fernandes|41|0q1c
 Germán Pezzella|41|070i0l
 Gianluca Pessotto|41|0102
 Giourkas Seitaridis|41|0a0x
-Giovanni Simeone|41|07090l
 Glenn Hoddle|41|0k0w1a
 Graeme Souness|41|0n0w1g
 Guillermo Varela|41|0o1n
 Gábor Király|41|0r0v0y
-Jean Makoun|41|000r1115
 Jean-Clair Todibo|41|050y0z1q
 Joakim Mæhle|41|060u
 Jonjo Shelvey|41|0m0t0y1g
 Jordan Veretout|41|00070c0r10
 José Sosa|41|02090a0j161h1m
 Kevin Nolan|41|0t0y
+Kostas Tsimikas|41|0c151g
 Kévin Gameiro|41|0a0d0e1k
-Marc-Vivien Foé|41|000q0y
 Markus Babbel|41|0j0s1g
 Mikel San José|41|081g
-Mohamed Sissoko|41|01070e1g1k1n
+Mohamed Sissoko|41|01070e1g1k
 Muhamed Bešić|41|0f0s
 Neil Taylor|41|0q0r
 Nicolás Lodeiro|41|141e
@@ -1387,7 +1390,6 @@ Noah Okafor|41|0209
 Nordin Amrabat|41|0g1d1p
 Pape Gueye|41|0d0h10
 Rafael Tolói|41|060c
-Ricardo Gabriel Álvarez|41|030x
 Riqui Puig|41|051j
 Rubén Baraja|41|0a0e
 Samuel Chukwueze|41|020h
@@ -1399,7 +1401,7 @@ Vieirinha|41|0u0x
 Vito Mannone|41|060m111a
 Vlad Chiricheș|41|090w0z
 Vladimír Weiss|41|0n0q15
-Wakaso Mubarak|41|0h121s
+Wakaso Mubarak|41|0h12
 Youssouf Fofana|41|020d1a
 Álvaro Fernández|41|0k0o0z1n
 Aaron Mokoena|40|0v1e
@@ -1420,22 +1422,19 @@ Cicinho|40|0c0h1n
 Ciro Ferrara|40|0109
 Claudio López|40|040e
 Cosmin Contra|40|020a
-Cristian Ansaldi|40|030a0j17
+Cristian Ansaldi|40|030a17
 Cédric Bakambu|40|0h0i10151d1i
-Daniele Rugani|40|01071e
 Danny Drinkwater|40|0k0o0r
 David Pizarro|40|03070c0q
 Dmytro Chyhrynskyi|40|0518
 Eduardo Antunes Coimbra|40|151m
 Enzo Scifo|40|031a1f
 Federico Fernández|40|090t
-Felix Nmecha|40|0p0q0u
 Gabriel Paletta|40|0206141g
 Gelson Martins|40|0a151a1c
 Gianluca Scamacca|40|060g0y
 Grégory Coupet|40|000a1k
 Guido Rodríguez|40|0e0i0l0y
-Gustavo Gómez|40|0214
 Horst Hrubesch|40|0p0s
 Hugo Viana|40|0e0t1c
 Hwang In-beom|40|0x1315
@@ -1450,7 +1449,6 @@ Josip Drmić|40|0s0v
 João Pereira|40|0e0z1c1h
 Julian Green|40|0j0s
 Julian Weigl|40|0p0z
-Kostas Tsimikas|40|0c151g
 Layvin Kurzawa|40|1a1k
 Leander Dendoncker|40|090r1f
 Lucas Ocampos|40|020d0l101a1e
@@ -1469,6 +1467,7 @@ Michael Gregoritsch|40|0s1q
 Mickaël Landreau|40|111k
 Milan Jovanović|40|181f1g
 Miroslav Stoch|40|0k1i1m
+Mustapha Hadji|40|0r1c
 Nabil Bentaleb|40|0t0w111q
 Nilmar|40|000h
 Odion Ighalo|40|0o1b
@@ -1476,20 +1475,25 @@ Oguchi Onyewu|40|020t1c
 Orkun Kökcü|40|0z1316
 Pablo Osvaldo|40|010306070c0x14
 Patrick Cutrone|40|02070e
+Patrick van Aanholt|40|0g0k0t1d
+Pervis Estupiñán|40|020h
 Rio Mavuba|40|0h11
 Rolando|40|03090x101f
 Roman Yaremchuk|40|000e0z151r
 Rémy Cabella|40|0t101115
 Sam Johnstone|40|0o0r12
 Serdar Taşçı|40|0j1l
+Serhou Guirassy|40|0p11
 Shota Arveladze|40|0n1e1h
 Stanislav Lobotka|40|091e
 Stefan Reuter|40|010j0p
 Stefano Pioli|40|0107
 Taribo West|40|0203
+Thiago Almada|40|000a0l
 Thomas Berthold|40|0c0j
 Tore André Flo|40|0k0n
 Victor Obinna|40|030y
+Wilfred Bouma|40|0g0r
 Zeki Çelik|40|010c111i
 Zlatko Zahovič|40|0e0x0z15
 Adrián San Miguel del Castillo|39|0i0y1g
@@ -1501,6 +1505,7 @@ Andros Townsend|39|0f0t0w
 Angeliño|39|0c0g0q1d
 Anthony Elanga|39|0o0t
 Armand Traoré|39|010m1a
+Armando Broja|39|0f0k
 Aron Winter|39|03041e
 Aïssa Mandi|39|0h0i11
 Callum Wilson|39|0t0y
@@ -1527,7 +1532,7 @@ Jakub Piotr Kiwior|39|0m0x
 Jan Vennegoor of Hesselink|39|0g12
 Jeffrén Suárez|39|051c
 Jermaine Pennant|39|0m1g
-Joaquín Correa|39|0103040d10
+Joaquín Correa|39|03040d10
 Johan Elmander|39|131d
 John Anthony Brooks|39|0u0z
 Juan Esnáider|39|010a0l0x1n
@@ -1543,6 +1548,7 @@ Mahamadou Diarra|39|001a1n
 Manuel Ugarte|39|0o1c1k
 Marten de Roon|39|060c13
 Martin Peters|39|0w0y
+Matheus Nunes|39|0q1c
 Matija Nastasić|39|070q1q
 Michael Rensing|39|0j0v
 Micky van de Ven|39|0u0w
@@ -1550,16 +1556,14 @@ Miguel Layún|39|060d0h0x
 Miguel Monteiro|39|0e0z
 Mladen Petrić|39|0p0s0y
 Moussa Sow|39|111i1m
-Mustapha Hadji|39|0r1c
 Mário Jardel|39|0x1c1d
 Mário Rui|39|090c0z
+Nick Woltemade|39|010t19
 Nicolás González Iglesias|39|050e0q0t0x
 Olaf Thon|39|0j1q
 Ozan Tufan|39|1h1i1m
 Papiss Cissé|39|0t1m
-Patrick van Aanholt|39|0g0k0t1d
 Paulo Bento|39|0z1c
-Pervis Estupiñán|39|020h
 Pierre van Hooijdonk|39|0z12131m
 Quincy Promes|39|0d1e
 Reiss Nelson|39|0m13
@@ -1567,28 +1571,25 @@ René van de Kerkhof|39|040g
 Robin Olsen|39|0c0f0r
 Royston Drenthe|39|0f131n
 Salih Özcan|39|0p0u16
+Samuel Kuffour|39|0c0j1e
 Santiago Giménez|39|020x13
 Sebastian Boenisch|39|0v191q
-Sejad Salihović|39|030s
+Sergio García de la Fuente|39|050i
 Sergio Rico|39|0d1k
-Serhou Guirassy|39|0p11
 Sotirios Kyrgiakos|39|0n0u1g
 Stephen Warnock|39|0r1g
 Strahinja Pavlović|39|021a
 Tarcisio Burgnich|39|010309
-Thiago Almada|39|000a0l
 Timo Hildebrand|39|0e1c1q
 Tom Huddlestone|39|0o0w
 Trevor Francis|39|060n0q
 Udo Lattek|39|050j0p0v
-Wilfred Bouma|39|0g0r
 Zoltán Czibor|39|050c
 Amine Gouiri|38|0010
 Andy King|38|0k0n
 Angelo Palombo|38|0307
-Armando Broja|38|0f0k
 Atiba Hutchinson|38|0g16
-Augusto Fernández|38|0a0e0l
+Augusto Fernández|38|0a0l
 Axel Tuanzebe|38|090o0r
 Bernard Lama|38|0y111k
 Bogdan Stancu|38|1d1i
@@ -1598,6 +1599,7 @@ Brett Holman|38|0r13
 Carl Jenkinson|38|0m0y
 Carlo Cudicini|38|02040k0w1j
 Christophe Jallet|38|001k
+Ciprian Marica|38|181q
 Conor Coady|38|0f1g
 Diego Tristán|38|0i0y
 Emil Kostadinov|38|0j0x1m
@@ -1608,7 +1610,7 @@ Fernando Couto|38|04050x
 Franco Mastantuono|38|070l1n
 Gheorghe Popescu|38|050g0w1d
 Giacomo Raspadori|38|06090a
-Gianluca Mancini|38|060c
+Gianluca Mancini|38|06070c
 Giovane Élber|38|00020j
 Giovanni Ferrari|38|0103
 Giuseppe Favalli|38|020304
@@ -1617,6 +1619,7 @@ Henrique Hilário|38|0k0x
 Houssem Aouar|38|000c1s
 Iñaki Peña|38|051d
 James Collins|38|0r0y
+Jarell Quansah|38|0v1g
 Jason Denayer|38|000q121d
 Jeremain Lens|38|0g161m
 Jetro Willems|38|0g0t
@@ -1634,14 +1637,12 @@ Marcos Senesi|38|0w13
 Mario Basler|38|0j19
 Mark González|38|0b0i1g
 Mateo Retegui|38|0614
-Matheus Nunes|38|0q1c
 Mauricio Pellegrino|38|050e1g
 Mauro Zárate|38|0304070y14
 Mazinho|38|070e
 Mike Hanke|38|0u1q
 Milos Kerkez|38|021g
 Mohamed Zidan|38|050p0s19
-Nick Woltemade|38|010t19
 Nicolás Gaitán|38|0a0z1114
 Nicolò Zaniolo|38|0306070c0r1d
 Patrik Berger|38|0p0r1g
@@ -1656,10 +1657,8 @@ Roberto Gagliardini|38|0306
 Roque Júnior|38|020v
 Ruud Krol|38|091e
 Róbert Mak|38|0q17
-Samuel Kuffour|38|0c0j1e
-Sandro Ramírez|38|050b0d0e0f
+Sandro Ramírez|38|050b0d0f
 Santiago Solari|38|030a0l1n
-Sergio García de la Fuente|38|050i
 Sergio Gómez|38|050b0p0q1f
 Steve Sidwell|38|0k0m0r
 Steven Berghuis|38|131e
@@ -1678,7 +1677,6 @@ Albert Ferrer|37|050k
 Andreas Samaris|37|0z15
 Ayyoub Bouaddi|37|0q11
 Brad Jones|37|131g1p
-Ciprian Marica|37|181q
 Ciprian Tătărușanu|37|000207
 Dado Pršo|37|0n1a
 Duško Tošić|37|0i1619
@@ -1692,7 +1690,6 @@ Giuseppe Signori|37|0304
 Henrique Adriano Buss|37|05090v
 Ibrahim Mbaye|37|0r1k
 Jacek Krzynówek|37|0u0v
-Jarell Quansah|37|0v1g
 Jermaine Jenas|37|0r0t0w
 Jesper Grønkjær|37|0a0k1e
 Jesús Manuel Corona|37|0d0x
@@ -1736,6 +1733,7 @@ Pierre Kalulu|37|000102
 Pierre Webó|37|1l1m
 Przemysław Tytoń|37|0g1e
 Quique Sánchez Flores|37|0e1n
+Radu Drăgușin|37|01070w
 Ramiro Funes Mori|37|0f0h0l1p
 Renato Veiga|37|010h0k1c
 Roberto Boninsegna|37|0103
@@ -1771,6 +1769,7 @@ Andrey Lunyov|36|0v17
 Antonio Barragán|36|0d0e0i1g
 Arie Haan|36|0g1e1f
 Arouna Koné|36|0d0f0g
+Billy Gilmour|36|090k0n
 Borja Valero|36|03070h1n
 Carney Chukwuemeka|36|0k0p0r
 Chancel Mbemba|36|0t0x10111f
@@ -1787,6 +1786,7 @@ Darko Kovačević|36|01040b15
 David Jarolím|36|0j0s
 Davide Frattesi|36|0304
 Davide Santon|36|030c0t
+Djed Spence|36|030w
 Dodi Lukebakio|36|0d0u0z1f
 Douglas Pereira dos Santos|36|050z16
 Emiliano Buendía|36|0r0v
@@ -1797,6 +1797,8 @@ Fernando Meira|36|0z171d
 Gaël Givet|36|101a
 Halil Altıntop|36|1h1q
 Hugo Broos|36|1f1r
+Ian Maatsen|36|0g0k0p0r13
+Isaac Kiese Thelin|36|0v1f
 Iván Campo|36|0e1n
 Jan Kromkamp|36|0g0h1g
 Jeffrey Bruma|36|0g0k0s0u131q
@@ -1807,6 +1809,7 @@ Jonathan Spector|36|0o0y
 Jorge Campos|36|1j1n
 Jorrel Hato|36|0k1e
 Joshua King|36|0f0o1m
+Josip Brekalo|36|070u
 José Kléberson|36|0o16
 Juan Antonio Pizzi|36|050e0h0l0x
 Karim El Ahmadi|36|0r131s
@@ -1822,8 +1825,8 @@ Luka Vušković|36|0s0w
 Léo Dubois|36|001d1l
 Marco Friedl|36|0j19
 Marek Čech|36|0x1h
-Mario Hermoso Canseco|36|0a0c0v1n
 Matt Turner|36|000m
+Matěj Kovář|36|0g0o0v
 Max Aarons|36|0e0n
 Max Kruse|36|0u191m
 Michel Bastos|36|000c11131q
@@ -1846,18 +1849,18 @@ Philipp Max|36|0g0j1q
 Pierluigi Casiraghi|36|01040k
 Quinten Timber|36|10131e
 Rabah Madjer|36|0e0x
-Radu Drăgușin|36|01070w
-Renato Tapia|36|0513
 Reto Ziegler|36|010s0w1m
 Riechedly Bazoer|36|0g0u0x1e
 Ritchie De Laet|36|0o0r
+Roméo Lavia|36|0k0q
 Ruslan Malinovskyi|36|0610181h
 Samu Castillejo|36|020e0h
 Sandro Wagner|36|0j19
 Seko Fofana|36|0q0x1p
 Sergej Barbarez|36|0p0s0v
 Shaun Maloney|36|0r12
-Sol Bamba|36|0a0w1h1k
+Simon Adingra|36|1a1e
+Sol Bamba|36|1h1k
 Stefano Sturaro|36|011c
 Steven Defour|36|0x1f
 Sébastien Bassong|36|0t0w
@@ -1867,11 +1870,13 @@ Tuncay Şanlı|36|0u1i1m
 Valeri Bojinov|36|01070q1c
 Vicente Iborra|36|0d0h15
 Victor Boniface|36|0v19
+Vitor Roque|36|050i
 Yannick Bolasie|36|0f0r1c1f
 Yaroslav Rakitskiy|36|1718
 Youssouf Sabaly|36|0i1k
 Yves Bissouma|36|0w111e
 Zdravko Kuzmanović|36|0307
+Álex Remiro|36|080b
 Aaron Mooy|35|0q12
 Abel Xavier|35|0c0f0g0z1d1g1j
 Aitor Karanka|35|081n
@@ -1885,12 +1890,12 @@ Amar Dedić|35|0t0z10
 Amine Harit|35|101k1l1q
 Andrea Poli|35|0203
 Angelo Di Livio|35|01070c
+Anthony Vanden Borre|35|071f
 Antonio Sanabria|35|050c0i
 Arnaut Groeneveld|35|0e0f0g0h0w1r
 Arthur Masuaku|35|0y1516
 Bebé|35|0o0z16
 Benoît Badiashile|35|090k1a
-Billy Gilmour|35|090k0n
 Brennan Johnson|35|0f0w
 Carlton Cole|35|0k0r0y12
 Cha Du-ri|35|0v12
@@ -1900,35 +1905,33 @@ Daniel Amokachi|35|0f161r
 Daniel Caligiuri|35|0u1q
 Danny Simpson|35|0o0t
 David Bentley|35|0m0w0y
-David Platt|35|010m0r
+David Platt|35|010m0o0r
 David Rozehnal|35|040s0t111k1r
 DeAndre Yedlin|35|0t0w1d1o
 Diafra Sakho|35|0y1i
-Djed Spence|35|030w
 Emanuel Pogatetz|35|0u0v0y
 Emerson Royal|35|02050i0w
 Enrico Chiesa|35|0407
 Facundo Medina|35|0l0v10
 Fernando Reges|35|0d0q0x1d
+Finidi George|35|0i1e
 Franco Di Santo|35|0k191q
 Freddy Rincón|35|091n
 Guillermo Franco|35|0h0y
 Henning Berg|35|0n0o
 Håvard Nordtveit|35|0m0y
-Ian Maatsen|35|0g0k0p0r13
 Iliman Ndiaye|35|0f0q10
-Isaac Kiese Thelin|35|0v1f
 James Chester|35|0o0r
 Jamie Redknapp|35|0w1g
 Jason Čulina|35|0g1e
 Jermaine Jones|35|0v161j1q
 Jordan Lukaku|35|041f
 Jorge Sánchez Ramos|35|0x1e
-Josip Brekalo|35|070u
 Juan Manuel Vargas|35|070i
 Kamil Grabara|35|010u1g
 Kerem Aktürkoğlu|35|0z1d1l1m
 Kerem Demirbay|35|0p0s0v1d
+Khéphren Thuram-Ulien|35|011a
 Lars Jacobsen|35|0f0s0y
 Ludovic Obraniak|35|1119
 Maghnes Akliouche|35|1a1k
@@ -1943,7 +1946,6 @@ Mario Suárez|35|070a0e
 Markus Rosenberg|35|191e
 Martin Dahlin|35|0c0s
 Matías Almeyda|35|03040d0l
-Matěj Kovář|35|0g0o0v
 Maxime Gonalons|35|000c0d
 Michał Żewłakow|35|151f
 Mido|35|0c0w0y101e
@@ -1956,13 +1958,11 @@ Pablo Fornals|35|0h0i0y
 Ray Wilkins|35|020k0n0o1k
 Rick Karsdorp|35|0c0g13
 Roman Neustädter|35|1m1q
-Roméo Lavia|35|0k0q
 Sadiq Umar|35|0b0c0e0n
 Sergey Semak|35|171k
 Sergio Asenjo|35|0a0h
 Shabani Nonda|35|0c1a1d
 Shane Duffy|35|0f12
-Simon Adingra|35|1a1e
 Simon Davies|35|0f0w
 Sonny Anderson|35|00050h101a
 Stephen Ireland|35|0q0r0t
@@ -1973,12 +1973,10 @@ Tomáš Kalas|35|0k1q
 Tosin Adarabioyo|35|0k0q0w
 Valentín Barco|35|0d0k14
 Viktor Kovalenko|35|0618
-Vincent Janssen|35|0r0w131m
-Vitor Roque|35|050i
+Vincent Janssen|35|0w131m
 Wim Kieft|35|0g1e
 Yusuf Demir|35|051d
 Zoltán Stieber|35|0r0s
-Álex Remiro|35|080b
 Álvaro González|35|0414
 İrfan Kahveci|35|1l1m
 Abdelaziz Barrada|34|101k
@@ -1992,7 +1990,6 @@ Amin Younes|34|091e1q
 Andreas Herzog|34|0j191j
 Andreas Hinkel|34|0d12
 Andrey Santos|34|0k0o
-Anthony Vanden Borre|34|071f
 Ardon Jashari|34|021r
 Aílton Gonçalves da Silva|34|0s16191q
 Benjamin Stambouli|34|0w1k1q
@@ -2007,24 +2004,22 @@ Denny Landzaat|34|131e
 Douglas Santos|34|0s17
 Dávid Hancko|34|070a13
 Fagner Conserva Lemos|34|0g0u
-Finidi George|34|0i1e
 Florian Grillitsch|34|191e
 Fran García|34|0i1n
 Francesco Coco|34|020305
 Giovanni Galli|34|020709
 György Garics|34|0609
+Hannibal Mejbri|34|0d0o1a
 Hedwiges Maduro|34|0d0e1e
 Ilaix Moriba|34|050e
 Jan Wouters|34|0g0j131e
 Jared Borgetti|34|0k1s
-Javier Aquino|34|050h
 Jean Seri|34|0x1d
 Jonas Gonçalves Oliveira|34|0e0z
 Jorge Andrade|34|010x
 Josip Šutalo|34|041e
 João Vieira Pinto|34|0a0z1c
 Juninho Paulista|34|0a12
-Khéphren Thuram-Ulien|34|011a
 Lacina Traoré|34|0f1a
 Lauren Etame Mayer|34|0d0m
 Lazar Marković|34|0z1c1f1g1h1m
@@ -2040,15 +2035,17 @@ Marko Rog|34|090d
 Martin Keown|34|0f0m0r
 Matias Fernandez-Pardo|34|0t11
 Matteo Ferrari|34|030c0f16
+Mattia Destro|34|02030c
 Matz Sels|34|0t1f
 Matías Viña|34|0c0l
-Mauricio Pinilla|34|0103060c1c
+Mauricio Pinilla|34|03061c
 Mert Günok|34|161i1l1m
 Miloš Jojić|34|0p1l
 Miralem Sulejmani|34|0z1e
 Mitchell Weiser|34|0j0v19
 Morten Hjulmand|34|0a1c
 Nathaniel Chalobah|34|090k
+Nestory Irankunda|34|0j1c
 Nigel Reo-Coker|34|0r0y
 Orestis Karnezis|34|0911
 Otto Addo|34|0p0s
@@ -2080,15 +2077,17 @@ Yaya Sanogo|34|0m1e
 Yuri Lodigin|34|1517
 Émile Mpenza|34|0q0s1q
 Abdoulaye Faye|33|0t0y
-Abdul Kader Keïta|33|00111d1s
+Abdul Kader Keïta|33|00111d
 Adri van Tiggelen|33|0g1f
 Ahmed Hassan|33|161f
+Alex Král|33|0y1q
 Alexis Ruano Delgado|33|0d0e16
 Amarildo Tavares da Silveira|33|02070c
 Amedeo Amadei|33|0306090c
 Andrés D'Alessandro|33|0l0u
 Anton Ferdinand|33|0y1i
 Arnau Tenas|33|050h1k
+Attilio Ferraris|33|040c
 Aurélien Chedjou|33|0h111d1i1l
 Aymen Abdennour|33|0e10191a
 Ben Doak|33|121g
@@ -2107,6 +2106,7 @@ Daniel Fonseca|33|01090c0l
 Daniel Maldini|33|020406
 Danny Murphy|33|0w1g
 Diego Carlos Santos Silva|33|0d0r0x1m
+Diego Moreira|33|00020k0z
 Diego Reyes|33|0b0x1m
 Dirceu|33|090a
 Eike Immel|33|0p0q
@@ -2122,7 +2122,8 @@ Garry Mendes Rodrigues|33|13151d1m1s
 Germán Burgos|33|0a0l
 Gerson|33|070c1017
 Gilberto da Silva Melo|33|030w
-Hannibal Mejbri|33|0d0o1a
+Guglielmo Vicario|33|010w
+Guus Til|33|0g13
 Hans Sarpei|33|0u0v1q
 Herbert Prohaska|33|030c
 Ignacio Camacho|33|0a0u
@@ -2136,6 +2137,8 @@ Jan Mølby|33|1e1g
 Jaroslav Drobný|33|0s19
 Javier Manquillo|33|0a0t101g
 Jesús María Pereda|33|050d1n
+Jocelyn Angloma|33|030e10111k
+Joey Veerman|33|0g0p
 John Ruddy|33|0f0t
 Jonathan Ikoné|33|07111k
 Jonathan Soriano|33|051b
@@ -2151,22 +2154,22 @@ Luís Boa Morte|33|0m0y1c
 Manuel Friedrich|33|0p0v19
 Marcelo Gallardo|33|0l1a1k
 Marcelo Zalayeta|33|01090d
+Marcus Holmgren Pedersen|33|1315
 Marek Heinz|33|0s1d
 Marin Pongračić|33|070j0p0u
 Marwin Hitz|33|0p0u
 Mateo Musacchio|33|02040h0l
-Mattia Destro|33|02030c
 Mauro Bellugi|33|0309
 Maxwel Cornet|33|000y
 Mevlüt Erdinç|33|1k1l1m
 Milot Rashica|33|16191d
 Mounir El Hamdaoui|33|070w1e
-Nestory Irankunda|33|0j1c
 Nicola Berti|33|03070w
 Niklas Moisander|33|191e
 Norberto Alonso|33|0l10
 Noureddine Naybet|33|0w1c
 Odsonne Édouard|33|121k
+Oh Hyun-gyu|33|1216
 Oier Olazábal|33|050b
 Otávio|33|0x1p
 Patrick Roberts|33|0q12
@@ -2198,6 +2201,7 @@ Trent Sainsbury|33|030g
 Tugay Kerimoğlu|33|0n1d
 Tyler Blackett|33|0o12
 Valentino Lazaro|33|030t0z
+Vedat Muriqi|33|041m
 Yann M'Vila|33|0315
 Yuri Berchiche|33|080b0w1k
 Zeno Debast|33|1c1f
@@ -2205,29 +2209,29 @@ Adrian Mierzejewski|32|1h1p
 Alberto Botía|32|050d151b
 Alessandro Gamberini|32|0709
 Alessio Tacchinardi|32|01060h
-Alex Král|32|0y1q
 Anatoliy Trubin|32|0z18
 Andrea Conti|32|0206
 André Almeida|32|0z1c
 André Santos|32|0m1m
 Angelo Anquilletti|32|0206
 Angelo Domenghini|32|03060c
-Attilio Ferraris|32|040c
 Barry Bannan|32|0r12
 Benik Afobe|32|0m1h
 Benoît Cheyrou|32|1011
 Bernard Genghini|32|101a
 Bonaventure Kalou|32|131k
 Borna Barišić|32|0n1h
+Brian McBride|32|0f0u
 Bryan Gil|32|0d0e0w
+Carlos Baleba|32|0o11
 Chris Hughton|32|0w0y
 Christian Wörns|32|0p0v1k
+Christos Tzolis|32|0m1r
 Colin Kâzım-Richards|32|1213151d1i1m
 Cristhian Mosquera|32|0e0m
 Cristiano Marques Gomes|32|000v1d
 Cuco Martina|32|0f13
 Danny Blanchflower|32|0r0w
-Diego Moreira|32|00020k0z
 Edimilson Fernandes|32|070y
 Efraín Juárez|32|05121n
 Emiliano Viviano|32|03070m1c
@@ -2239,9 +2243,8 @@ Gaetano Castrovilli|32|0407
 Gary Caldwell|32|0t12
 Giuseppe Giannini|32|090c
 Gonzalo Rodríguez|32|070h
-Guglielmo Vicario|32|010w
+Gonçalo Paciência|32|0x151q
 Gustavo Poyet|32|0i0k0w
-Guus Til|32|0g13
 Guy Demel|32|0m0p0s0y
 Gökhan Zan|32|161d
 Habib Beye|32|0r0t101k
@@ -2255,8 +2258,6 @@ Jan Polák|32|0u1f
 Jann-Fiete Arp|32|0j0s
 Jefferson Montero|32|0h0i
 Jesper Lindstrøm|32|090f0u
-Jocelyn Angloma|32|030e10111k
-Joey Veerman|32|0g0p
 Johan Mojica|32|060h
 Jon Flanagan|32|0n1g
 Josep Samitier|32|051n
@@ -2272,9 +2273,9 @@ Leon Balogun|32|0n19
 Luc Nilis|32|0g0r1f
 Lucas Silva Borges|32|101n
 Luciano Narsingh|32|0g131e
+Luis Milla|32|050e1n
 Mancini|32|02030c
 Marco Motta|32|01060c
-Marcus Holmgren Pedersen|32|1315
 Mathys Tel|32|0j0w
 Matt Targett|32|0r0t
 Mattia Caldara|32|010206
@@ -2296,7 +2297,6 @@ Nikola Katić|32|0n1q
 Nils Petersen|32|0j19
 Norman Whiteside|32|0f0o
 Ogenyi Onazi|32|041h
-Oh Hyun-gyu|32|1216
 Oleguer Presas|32|051e
 Pablo Contreras|32|151a1c
 Patrick Müller|32|001a
@@ -2308,7 +2308,7 @@ Rafa Mir|32|050d0e
 Rafael Gordillo|32|0i1n
 Rey Manaj|32|0305
 Riccardo Saponara|32|0207
-Roger Ibañez da Silva|32|04060c
+Roger Ibañez da Silva|32|060c
 Rolando Mandragora|32|0107
 Roy Carroll|32|0n0o0y15
 Ryan Shawcross|32|0o1o
@@ -2321,8 +2321,8 @@ Steve Staunton|32|0r1g
 Søren Lerby|32|0g0j1a1e
 Tariq Lamptey|32|070k
 Tim Matavž|32|0g1i
+Troy Parrott|32|0i0w
 Uğurcan Çakır|32|1d1h
-Vedat Muriqi|32|041m
 Victor Nelsson|32|0c1d
 Vladimir Jugović|32|0103040a1a
 Vyacheslav Shevchuk|32|1718
@@ -2340,10 +2340,8 @@ Andrea Dossena|31|091g
 Andy van der Meyde|31|030f0g1e
 Angel Gomes|31|0o1011
 Antonio Mirante|31|01020c
-Brian McBride|31|0f0u
-Carlos Baleba|31|0o11
+Billy Meredith|31|0o0q
 Carlos Pavón|31|091j
-Christos Tzolis|31|0m1r
 Claudio Borghi|31|020l
 Cristiano Biraghi|31|030607
 Daniel Sánchez Ayala|31|0d1g
@@ -2364,7 +2362,6 @@ Florent Sinama-Pongolle|31|0a1c1g
 Florin Andone|31|0h1d
 Frank Arnesen|31|0e0g1e1f
 Glen Kamara|31|0m0n
-Gonçalo Paciência|31|0x151q
 Guillermo Amor|31|05070h
 Henk Timmer|31|131e
 Henri Saivet|31|0t1i
@@ -2397,7 +2394,6 @@ Liam Ridgewell|31|0r0y
 Loïc Badé|31|0d0v
 Lucas Alario|31|0l0v
 Luis Cubilla|31|050l
-Luis Milla|31|050e1n
 Magnus Hedman|31|0k12
 Marco Benassi|31|0307
 Marco Donadel|31|020709
@@ -2411,7 +2407,7 @@ Mikel Alonso|31|080b
 Mineiro|31|0k1q
 Mitchel Bakker|31|060v111e1k
 Mouctar Diakhaby|31|000e
-Nenê|31|0y1a1k1n
+Nenê|31|0y1a1k
 Nick Barmby|31|0f0w1g
 Nicola Sansone|31|0h0j
 Nicolás Pareja|31|0d1f
@@ -2421,6 +2417,7 @@ Orlando Engelaar|31|0g1q
 Pablo García|31|020a1n
 Paul McGrath|31|0o0r
 Paul Wanner|31|0g0j
+Quincy Owusu-Abeyie|31|0m1e
 Rafael Alkorta|31|081n
 Ralf Edström|31|0g1a
 Raoul Bellanova|31|020306
@@ -2429,11 +2426,13 @@ Raúl de Tomás|31|0z1n
 Reinier|31|0p1n
 Riccardo Orsolini|31|0106
 Richard Wright|31|0f0m0q0y
+Rio Ngumoha|31|0k1g
 Robert Snodgrass|31|0r0y
 Robert de Pinho de Souza|31|0g0i1s
 Roberto Pruzzo|31|070c
 Rogelio Funes Mori|31|0l0z
 Romeo Benetti|31|0102030c
+Saud Abdulhamid|31|0c1b1s
 Segundo Castillo|31|0f1b
 Servet Çetin|31|1d1m
 Shaka Hislop|31|0t0y
@@ -2444,6 +2443,7 @@ Stefan Šćepović|31|121r
 Thomas Brdarić|31|0u0v
 Thomas Linke|31|0j1q
 Tiago Ilori|31|0r1c1g
+Tijani Babangida|31|1e1s
 Tino Livramento|31|0k0t
 Tom Carroll|31|0r0w
 Tomas Danilevičius|31|0m1r
@@ -2467,7 +2467,7 @@ Adrian Ilie|30|0e161d
 Albert Celades|30|051n
 Alejandro Damián Domínguez|30|0e0l1517
 Alejandro Scopelli|30|030c0z
-Alex Teixeira|30|0316181g
+Alex Teixeira|30|16181g
 Amadou Diawara|30|090c1f
 Anders Limpar|30|0f0m
 Antar Yahia|30|031p
@@ -2476,7 +2476,6 @@ Asier del Horno|30|080e0k
 Aster Vranckx|30|020u
 Bakari Koné|30|101s
 Benoît Pedretti|30|001011
-Billy Meredith|30|0o0q
 Carl Medjani|30|151a1g1h
 Carles Pérez|30|050c
 Christopher Samba|30|0r1h
@@ -2488,6 +2487,7 @@ Derrick Luckassen|30|0g1f
 Duncan Ferguson|30|0f0n0t
 Dídac Vilà|30|020i
 Edgaras Jankauskas|30|0b0x0z1r
+Emmanuel Dennis|30|1l1r
 Ethan Mbappé|30|111k
 Fabian Ernst|30|0s16191q
 Facundo Roncaglia|30|070e14
@@ -2501,6 +2501,7 @@ Giancarlo De Sisti|30|070c
 Glenn Hysén|30|070g1g
 Grant Hanley|30|0n0t
 Hamza Mendyl|30|111q
+Hassan Yebda|30|090z
 Henri Lansbury|30|0m0r0y
 Héctor Rial|30|101n
 Ignacio María González|30|0e0t1a
@@ -2519,6 +2520,8 @@ Jorge Andújar Moreno|30|0d1q
 José Manuel Jurado|30|0a1n1q
 José Rodolfo Pires Ribeiro|30|030c
 Karim Rekik|30|0d0g0q1013
+Kiko Femenía|30|050h
+Koni De Winter|30|0102
 Kévin Constant|30|021h
 Libor Kozák|30|040r
 Luc Castaignos|30|03131c
@@ -2536,6 +2539,7 @@ Michael Mancienne|30|0k0s
 Miguel Torres Gómez|30|151n
 Mikel Balenziaga|30|080b
 Miodrag Belodedici|30|0e0h
+Modeste Mbami|30|101k1s
 Mohamed Simakan|30|101p
 Nacer Barazite|30|0m1a
 Nathaniel Phillips|30|121g
@@ -2560,11 +2564,9 @@ Pietro Ferraris|30|0309
 Pietro Serantoni|30|01030c
 Pizzi|30|0a0z1l
 Prince Tagoe|30|1i1s
-Quincy Owusu-Abeyie|30|0m1e
 Raimond Aumann|30|0j16
 Raphaël Wicky|30|0a0s19
 Reinaldo da Cruz Oliveira|30|1k1s
-Renato Ibarra|30|051n
 Richmond Boakye|30|0106
 Ricky van Wolfswinkel|30|0i1c
 Roberto Hilbert|30|0v16
@@ -2572,15 +2574,11 @@ Robson Ponte|30|0u0v
 Rúben Micael|30|0a0x
 Salif Diao|30|1a1g
 Samuel Holmén|30|1i1l1m
-Saud Abdulhamid|30|0c1b1s
 Sergi Gómez|30|050d
 Stefano Tacconi|30|0103
 Stefanos Kapino|30|1519
 Suk Hyun-jun|30|0x1e1h
 Thomas Christiansen|30|050h
-Thomas Kraft|30|000j
-Tijani Babangida|30|1e1s
-Troy Parrott|30|0i0w
 Vivian Woodward|30|0k0w
 Willi Schulz|30|0s1q
 Wilson Isidor|30|171a
@@ -2600,9 +2598,12 @@ Anass Salah-Eddine|29|0c0g1e
 Andrea Petagna|29|020609
 Arthur Numan|29|0g0n
 Arthur Vermeeren|29|0a10
+Ayden Heaven|29|0m0o
+Benjamin Tahirović|29|0c1e
 Bruno Metsu|29|111f
 Chris Sutton|29|0k0r12
 Ciriaco Sforza|29|030j
+Claudio Echeverri|29|0l0q0v0z
 César Rodríguez Álvarez|29|050i
 Daniel Arzani|29|0q12
 Daniel Díaz|29|0a14
@@ -2610,7 +2611,7 @@ Daniele Padelli|29|031g
 Danny Guthrie|29|0o0t1g
 Darius Vassell|29|0q0r
 Darío Benedetto|29|1014
-Darío Cvitanich|29|0l141e
+Darío Cvitanich|29|141e
 David N'Gog|29|1g1k
 Davie Selke|29|0s191l
 Denis Vavro|29|040u
@@ -2620,8 +2621,8 @@ Dwight Gayle|29|0m0t
 Ed de Goey|29|0k13
 Edin Višća|29|1h1l
 Emiliano Moretti|29|01070e
-Emmanuel Dennis|29|1l1r
 Enrique Collar|29|0a0e
+Eric Addo|29|0g1r
 Erwin Vandenbergh|29|111f
 Faas Wilkes|29|030e
 Fabio Pecchia|29|0109
@@ -2632,7 +2633,6 @@ Filip Jörgensen|29|0h0k
 Georges-Kévin Nkoudou|29|0w10161a
 Georgiy Sudakov|29|0z18
 Guilherme Arana|29|060d
-Hassan Yebda|29|090z
 Henri Bedimo|29|0010
 Imanol Agirretxe|29|080b
 Ivica Ivušić|29|0315
@@ -2641,7 +2641,7 @@ Iván Piris|29|0c1c
 Jack Hendry|29|121r
 Jacob Ramsey|29|0r0t
 James Beattie|29|0f0n
-Javier Balboa|29|050z1n
+Javier Balboa|29|0z1n
 Javier Irureta|29|080a0i
 Jesper Blomqvist|29|020f0o
 Jhon Durán|29|0r0z171m1p
@@ -2662,8 +2662,6 @@ Jérémy Morel|29|0010
 Kenan Karaman|29|161q
 Kenny Miller|29|0n121i
 Kevin Diks|29|0713
-Kiko Femenía|29|050h
-Koni De Winter|29|0102
 Kristoffer Olsson|29|0m1f
 Larbi Benbarek|29|0a10
 Laurie Cunningham|29|0o101n
@@ -2690,7 +2688,6 @@ Mehmet Aurélio|29|0i161h1m
 Mert Nobre|29|161m
 Michele Andreolo|29|0409
 Milenko Ačimovič|29|0w111s
-Modeste Mbami|29|101k1s
 Modibo Maïga|29|0y1p
 Morgan Amalfitano|29|0y1011
 Morgan Sanson|29|0r10
@@ -2706,11 +2703,13 @@ Papy Djilobodji|29|0k19
 Patrick Owomoyela|29|0p0s19
 Paul Konchesky|29|0w0y1g
 Pedro Gonçalves|29|071c
+Peguy Luyindula|29|00101k
+Peter Reid|29|0f0q
+Rachid Ghezzal|29|0007161a
 Ray Kennedy|29|0m1g
 Ricardo Gomes|29|0z1k
 Ricardo Sá Pinto|29|0b1c
 Richard Ríos|29|0z1s
-Rio Ngumoha|29|0k1g
 Roberto Jiménez Gago|29|0a0y0z15
 Rodrigo Tello|29|161c
 Romeo Castelen|29|0s13
@@ -2738,21 +2737,17 @@ Zakaria Labyad|29|0g1c1e
 Éder Álvarez Balanta|29|0l1q1r
 Óscar Córdoba|29|1416
 Abdoulay Konko|28|0104060d
-Alan Pulido|28|151n
 Alfonso Pedraza|28|040h0i
 Ariel Ibagaza|28|0a0h15
 Aristide Guarneri|28|0309
 Auston Trusty|28|0m12
-Ayden Heaven|28|0m0o
 Bart Goor|28|131f
-Benjamin Tahirović|28|0c1e
 Bernardo Corradi|28|03040e0q
 Beñat Etxebarria|28|080i
 Branko Oblak|28|0j1q
 Brian Kidd|28|0f0m0o0q
 Cameron Carter-Vickers|28|0w12
 Carlos Diogo|28|0l1n
-Claudio Echeverri|28|0l0q0v0z
 Cyriel Dessers|28|0n13
 Daniel Bravo|28|00101a1k
 Diego Alonso|28|0a0e
@@ -2761,7 +2756,6 @@ Eliesse Ben Seghir|28|0v1a
 Emerson Thome|28|0k0z
 Emiliano Rigoni|28|0617
 Emmanuel Rivière|28|0t1a
-Eric Addo|28|0g1r
 Erkan Zengin|28|161h
 Fabio Liverani|28|040709
 Federico Peluso|28|010406
@@ -2782,8 +2776,9 @@ Harald Nielsen|28|020309
 Haris Vučkić|28|0n0t
 Hugo Gatti|28|0l14
 Issa Kaboré|28|0q0z1019
+Ivan Cavaleiro|28|0z111a
 Ivica Kralj|28|0g0x
-Iván Marcano|28|0c0h0i0x15
+Iván Marcano|28|0c0h0x15
 James Tavernier|28|0n0t
 Jasmin Kurtić|28|0607
 Javi Gracia|28|080b0h
@@ -2797,7 +2792,6 @@ John Jensen|28|0m0s
 Johnny Cardoso|28|0a0i
 Jonas Thern|28|090c0n0z
 Jonathan Santana|28|0l0u
-Jonathas de Jesus|28|0b0d
 Jordan Larsson|28|051q
 Jorge Carrascal|28|0d0l
 Josuha Guilavogui|28|0a0u
@@ -2826,6 +2820,7 @@ Matías Silvestre|28|020314
 Mbwana Samata|28|0r1m
 Miguel Gutiérrez|28|090v1n
 Mista|28|0a0e1n
+Mohamed Kallon|28|031a1b1s
 Myron Boadu|28|0g1a
 Nathan Saliba|28|0h1f
 Nolberto Solano|28|0r0t0y14
@@ -2834,14 +2829,11 @@ Pablo Orbaiz|28|0815
 Panagiotis Tachtsidis|28|0c15
 Pascal Feindouno|28|1a1p
 Pedro Chirivella|28|0e1g
-Peguy Luyindula|28|00101k
 Per Krøldrup|28|070f
 Peter Løvenkrands|28|0n0t1q
-Peter Reid|28|0f0q
 Peter Withe|28|0r0t
 Pierre Womé|28|030c19
 Pietro Pellegri|28|021a
-Rachid Ghezzal|28|0007161a
 Rami Shaaban|28|0m0y
 Rhian Brewster|28|0k1g
 Ricardo Gareca|28|0l14
@@ -2859,6 +2851,7 @@ Søren Larsen|28|131q
 Thelo Aasgaard|28|0n1f
 Thomas Dooley|28|0v1q
 Thomas Helveg|28|0203
+Timothée Atouba|28|0s0w1e
 Timothée Kolodziejczak|28|000d1q
 Tino Costa|28|070e
 Tom Lawrence|28|0f0n0o
@@ -2883,10 +2876,10 @@ Arnold Mühren|27|0o1e
 Arthur Mendonça Cabral|27|070z
 Brian McClair|27|0o0r12
 Bruno Labbadia|27|0j0s19
+Bruno Uvini|27|090w1p1s
 Bruno Zuculini|27|0e0l0q
 Caner Erkin|27|03161d1l1m
 Carles Gil|27|0e0r
-Carlos Alberto Peña|27|0n1n
 Cedric Itten|27|0n19
 Craig Moore|27|0n0t
 Daniel Carriço|27|0d1c
@@ -2895,9 +2888,11 @@ Daryl Murphy|27|0t12
 Dean Saunders|27|0r0z1d1g
 Dejan Petković|27|0d1n1s
 Diego Tardelli|27|0g0i
+Dino Sani|27|0214
 Dmitri Khokhlov|27|0b0g
+Edgar Ié|27|050h11131c1h1l
 Erick Pulgar|27|071d
-Ervin Zukanović|27|0607090c
+Ervin Zukanović|27|06090c
 Ezequiel Ponce|27|0c11
 Ezequiel Schelotto|27|03061c
 Fabián Carini|27|0103
@@ -2913,12 +2908,12 @@ Glenn Strömberg|27|060z
 Guilherme Siqueira|27|03040a0e0z
 Gökhan Gönül|27|161m
 Gökhan Töre|27|0k0s0v0y16
+Herbert Kilpin|27|0203
 Houssine Kharja|27|03070c1c1k
 Ibrahim Ba|27|0210
 Ilias Akhomach|27|050h
 Isaac Hayden|27|0m0t
 Ishak Belfodil|27|000319
-Ivan Cavaleiro|27|0z111a
 Jakub Kamiński|27|0u0z
 Jarrad Branthwaite|27|0f0g
 Javier Portillo|27|071n1r
@@ -2927,11 +2922,13 @@ José Roberto de Oliveira|27|0z1q
 José Ángel Crespo|27|0d0r
 Julio Alberto Moreno|27|050a
 Julio dos Santos|27|0j0u
+Jérémie Boga|27|01060k
 Jérémie Bréchet|27|00030b0g
 Kenny Sansom|27|0f0m0t
 Khalilou Fadiga|27|031k1r
 Lassina Traoré|27|181e
 Lautaro Acosta|27|0d14
+Lewis Hall|27|0k0t
 Luciano Figueroa|27|0h0l14
 Luciano Galletti|27|090a15
 Luis Amaranto Perea|27|0a14
@@ -2944,6 +2941,7 @@ Matteo Brighi|27|01060c
 Michael Johnson|27|0f0q
 Michael Tarnat|27|0j0q
 Miguel Ángel Alonso|27|050b
+Mika Godts|27|1e1f1k
 Mika Väyrynen|27|0g1j
 Miku|27|0e12
 Miroslav Karhan|27|0i0u16
@@ -2966,6 +2964,7 @@ Robert Acquafresca|27|0306
 Roberto Anzolin|27|0106
 Roberto Fernández Bonillo|27|050e0h
 Rodrigo Riquelme Reche|27|0a0i
+Rodrigo Zalazar|27|1c1q
 Rubén Pérez del Mármol|27|0a0i
 Ryan Kent|27|0n1g1m
 Rômulo Souza Orestes Caldeira|27|010407
@@ -2983,7 +2982,7 @@ Stefano Okaka|27|0c1f1l
 Steven Vitória|27|0x0z
 Sébastien Corchia|27|0d0z111k
 Tamás Hajnal|27|0p1q
-Timothée Atouba|27|0s0w1e
+Tolgay Arslan|27|0p0s161m
 Tom De Mul|27|0d1e
 Tyler Fletcher|27|0o0q
 Valentín Castellanos|27|040y
@@ -2996,6 +2995,7 @@ Wim Suurbier|27|1a1e1q
 Yankuba Minteh|27|0t13
 Youssouf Mulumbu|27|121k
 Yvon Douis|27|111a
+Zvonimir Vukić|27|0a18
 Álvaro Fernández Llorente|27|0d1a
 Ángel López|27|0h0i
 Éric Deflandre|27|001r
@@ -3008,11 +3008,10 @@ Alfred N'Diaye|26|0h0i1i
 Andrija Delibašić|26|0b0i0z
 Aras Özbiliz|26|161e
 Arif Erdem|26|0b1d
-Bakaye Traoré|26|02071i
+Bakaye Traoré|26|021i
 Ben Godfrey|26|060f0n
 Benjamin Lecomte|26|0a1a
 Boubacar Sanogo|26|0s19
-Bruno Uvini|26|090w1p1s
 Carlo Ceresoli|26|010306
 Carlo Parola|26|0104
 Carlos Alcaraz|26|010f
@@ -3028,7 +3027,6 @@ Devyne Rensch|26|0c1e
 Dion Dublin|26|0o0r12
 Djimi Traoré|26|101a1g
 Ederson Honorato Campos|26|0004
-Edgar Ié|26|050h11131c1h1l
 Edon Zhegrova|26|0111
 Eduardo Berizzo|26|0l10
 Fabián Estoyanoff|26|0e1p
@@ -3052,7 +3050,6 @@ Giuliano|26|171l1m1p
 Giuliano Sarti|26|010307
 Heinrich Kwiatkowski|26|0p1q
 Henry Onyekuru|26|0f151a1d1f
-Herbert Kilpin|26|0203
 Hernán Pérez|26|0h15
 Iago Herrerín|26|080e
 Igor Korneev|26|0513
@@ -3061,8 +3058,8 @@ István Nyers|26|03050c
 Ivan Pelizzoli|26|060c
 Javi Navarro|26|0d0e
 Jiří Jarošík|26|0k12
+Josep Martínez|26|0305
 Juanfran|26|0e161e
-Jérémie Boga|26|01060k
 Jörg Heinrich|26|070p
 Júnior Alonso|26|1114
 Kenneth Vermeer|26|131e1r
@@ -3075,13 +3072,14 @@ Marcelo Estigarribia|26|0106
 Marco Sportiello|26|020607
 Mark Bosnich|26|0k0o0r
 Mathieu Bodmer|26|00111k
+Matteo Ruggeri|26|060a0r
+Matías Galarza|26|0l1o
 Max Tonetto|26|020c
 Maxime Lestienne|26|0g1r
 Maxime Lopez|26|0710
 Mbo Mpenza|26|1c1d1f
 Michael Agazzi|26|0206
 Miki Roqué|26|0i1g
-Mohamed Kallon|26|031a1s
 Nelson Vivas|26|030l0m14
 Nicola Leali|26|0115
 Olcay Şahan|26|0v161h
@@ -3092,8 +3090,8 @@ Ramón Grosso|26|0a1n
 Ricardo López Felipe|26|0a0o
 Ricardo van Rhijn|26|1e1r
 Robert Taylor|26|1j1o
+Roberto Cabañas|26|0014
 Rodrigo Mora|26|0c0x
-Rodrigo Zalazar|26|1c1q
 Rubén Olivera|26|01070a
 Salih Uçan|26|0c161l1m
 Sambou Yatabaré|26|15191a
@@ -3105,7 +3103,6 @@ Simone Verdi|26|0209
 Steffen Freund|26|0p0w1q
 Stéphane Demol|26|0x1f
 Tolga Zengin|26|161h
-Tolgay Arslan|26|0p0s161m
 Tomasz Radzinski|26|0f1f
 Tümer Metin|26|161m
 Unai Núñez|26|080e
@@ -3114,7 +3111,6 @@ Vitorino Antunes|26|0c1c
 Xisco|26|0e0i
 Yacine Adli|26|02071k
 Zoumana Camara|26|03101k
-Zvonimir Vukić|26|0a18
 Álvaro Fidalgo|26|0i1n
 Óscar Rodríguez Arnaiz|26|0d1n
 İsmail Köybaşı|26|161h1m
@@ -3131,13 +3127,13 @@ Antonio Donnarumma|25|0209
 Arnold Scholten|25|131e
 Bastian Oczipka|25|0v1q
 Brandão|25|1018
+Calvin Bassey|25|0n1e
 Carlos Fernández Luna|25|0b0d
 Carlos Vinícius|25|090g0w0z1a1d
 Caspar Memering|25|0s1q
 Dany Nounkeu|25|161d1i
 David Martin|25|0y1g
 Delvin Ndinga|25|151a
-Dino Sani|25|0214
 Eduard Sobol|25|181r
 Emanuel Mammana|25|000l17
 Enzo Zidane|25|011n
@@ -3158,6 +3154,7 @@ Hossam Ghaly|25|0w131p
 Hugo Ibarra|25|0x141a
 Humberto Maschio|25|030607
 Héctor Fort|25|050b
+Hélder Costa|25|0e0z1a1s
 Ivan Nielsen|25|0g13
 Javi Fuego|25|0e0h
 Javier Chevantón|25|060d1a
@@ -3169,7 +3166,7 @@ Johnny Ekström|25|0i0j
 Jonathan Rodríguez|25|0z1p
 Jonjoe Kenny|25|0f121q
 Josemi|25|0h1g
-Josep Martínez|25|0305
+Joseph-Désiré Job|25|001s
 Josh Onomah|25|0r0w
 José Araquistáin|25|0b1n
 José Mari|25|020a0d0h0i
@@ -3181,8 +3178,8 @@ Keirrison|25|05070z
 Konrad de la Fuente|25|051015
 Kurt Jara|25|0e1q
 Kyle Bartley|25|0m0n
+Lamine Diatta|25|000t1016
 Laurent Robert|25|0t0z1k
-Lewis Hall|25|0k0t
 Lluís Carreras|25|050a
 Luca Cigarini|25|06090d
 Luca Waldschmidt|25|0s0u0z
@@ -3193,13 +3190,10 @@ Marcus Edwards|25|0w1c
 Martí Ventolrà|25|050d
 Marvelous Nakamba|25|0r1r
 Matteo Gabbia|25|020h
-Matteo Ruggeri|25|060a0r
-Matías Galarza|25|0l1o
 Mauricio Pineda|25|0914
 Mauro Rosales|25|0l1e
 Meho Kodro|25|050b
 Miguel Reina|25|050a
-Mika Godts|25|1e1f1k
 Milan Biševac|25|00041k
 Miroslav Votava|25|0a0p19
 Mohammed Noor|25|1p1s
@@ -3217,8 +3211,8 @@ Rabbi Matondo|25|0n0q1q
 Ray Houghton|25|0r0y1g
 Renato Olmi|25|0103
 René Vandereycken|25|1f1r
+Ricardo Faty|25|0c0v1i
 Roberto Bonano|25|050l
-Roberto Cabañas|25|0014
 Rodolfo Arruabarrena|25|0h14
 Rolando Bianchi|25|04060q
 Rubén Gracia|25|0a0h
@@ -3228,6 +3222,7 @@ Salaheddine Bassir|25|111b
 Salva Ballesta|25|0a0d0e
 Sammy McIlroy|25|0o0q
 Sheyi Ojo|25|0n1g
+Stan Valckx|25|0g1c
 Stanley Menzo|25|0g1e
 Stuart McCall|25|0f0n
 Tarik Oulida|25|0d1e
@@ -3250,6 +3245,7 @@ Abdulellah Al-Malki|24|1b1s
 Adama Traoré|24|111a
 Albano Bizzarri|24|041n
 Alfréd Schaffer|24|0j0s
+Ali Lawgami|24|1b1p
 Andri Guðjohnsen|24|051n
 Andy Diouf|24|031k
 Angelo Sormani|24|0207090c
@@ -3257,6 +3253,7 @@ Antonello Cuccureddu|24|0107
 Antonio Luna Rodríguez|24|0d0r
 Artur Jorge|24|0x0z
 Attilio Giovannini|24|0304
+Attilio Lombardo|24|0104
 Avi Cohen|24|0n1g
 Axel Werner|24|0a14
 Björn Engels|24|0r151r
@@ -3265,7 +3262,7 @@ Brice Dja Djédjé|24|101k
 Bruce Rioch|24|0f0r
 Bruno Giordano|24|0409
 Bruno Peres|24|0c1h
-Calvin Bassey|24|0n1e
+Bryan Zaragoza|24|0c0j
 Carlo Annovazzi|24|0206
 Carlos Daniel Tapia|24|0l14
 Celso Ayala|24|0a0i0l
@@ -3309,7 +3306,6 @@ Giovanni Stroppa|24|0204
 Giuseppe Savoldi|24|0609
 Hrvoje Milić|24|070915
 Humberto Coelho|24|0z1k
-Hélder Costa|24|0e0z1a1s
 Jaume Doménech|24|0e0h
 Jean-Kévin Augustin|24|1a1k
 Jerry St. Juste|24|131c
@@ -3322,14 +3318,12 @@ Jorge Bermúdez|24|0z1415
 Jorge Otero|24|0a0e0i
 Jorrit Hendrix|24|0g13
 Joseba Llorente|24|0b0h
-Joseph-Désiré Job|24|001s
 Jovane Cabral|24|04151c
 Juan Bautista Agüero|24|0d1n
 Júlio César da Silva|24|010p19
 Kenan Kodro|24|080b
 Kevin Sheedy|24|0f0t1g
 Ki-Jana Hoever|24|0g1e1g
-Lamine Diatta|24|000t1016
 Lefter Küçükandonyadis|24|071m
 Leonardo Cilaurren|24|080l
 Lucidio Sentimenti|24|0104
@@ -3350,6 +3344,7 @@ Nery Castillo|24|0q1518
 Niclas Jensen|24|0g0p0q
 Nicolas Isimat-Mirin|24|0g161a
 Nicolò Rovella|24|0104
+Ola Solbakken|24|0c15
 Omar Rekik|24|0m0q1013
 Omar Richards|24|0j15
 Pachín|24|0i1n
@@ -3362,7 +3357,6 @@ Philippe Vercruysse|24|101b1p
 Pietro Paolo Virdis|24|0102
 Pär Zetterberg|24|151f
 Renato Cajá|24|1i1s
-Ricardo Faty|24|0c0v1i
 Riki|24|0a1n
 Rob Lee|24|0t0y
 Rob Witschge|24|131e1s
@@ -3383,7 +3377,6 @@ Sergi Canós|24|050e151g
 Sergio Sánchez Ortega|24|0d1n
 Sidnei|24|0i0z16
 Soualiho Meïté|24|020z111a
-Stan Valckx|24|0g1c
 Steve Archibald|24|050w
 Steve Hodge|24|0r0w
 Tabaré Viudez|24|020l
@@ -3400,7 +3393,6 @@ Zoran Filipović|24|0z1r
 Aarón Ñíguez|23|0e0n
 Abdoulay Diaby|23|11161c1f1r
 Adil Aouchiche|23|1k1q
-Ahmed Dokhi|23|1b1p1s
 Aitor Ocio|23|080d
 Alan Curbishley|23|0r0y
 Alcides Araújo Alves|23|0g0k0z1q
@@ -3410,21 +3402,19 @@ Aleksandar Pešić|23|061s
 Alex Pritchard|23|0w0y
 Alexandre Moreno Lopera|23|050i0r
 Alfredo Rojas|23|0a0i0l14
-Ali Lawgami|23|1b1p
 Andrzej Juskowiak|23|0u151c
 Andy Gray|23|0f0n0r
 Anice Badri|23|111s
 Anthony Gardner|23|0f0w
 Antonio Chimenti|23|010c
-Attilio Lombardo|23|0104
 Ayhan Akman|23|161d
 Ben Davies|23|0n1g
 Bertrand Crasson|23|091f
 Bill Tuiloma|23|101j
+Bohdan Mykhaylychenko|23|181f
 Borja González|23|0a0r
 Borja Viguera|23|080b
 Bruno Mora|23|0102
-Bryan Zaragoza|23|0c0j
 Caio Henrique|23|0a1a1e
 Carlos Ascues|23|0u0z
 Carlos Humberto Paredes|23|0x1c
@@ -3435,6 +3425,7 @@ Cyril Domoraud|23|0203101a
 Damià Abella|23|050i
 Daniel Peretz|23|0j0s
 David Fuster|23|0h15
+David Jurásek|23|0z16
 Delfí Geli|23|050a
 Derlei|23|0x0z1c
 Diego Fuser|23|0204070c
@@ -3447,6 +3438,7 @@ Emil Holm|23|0106
 Enrique Romero|23|0e0i
 Eulogio Martínez|23|050a
 Evaristo de Macedo|23|051n
+Ezequiel Fernández|23|0v14
 Fabricio Agosto Ramírez|23|0i16
 Fernando Cruz|23|0z1k
 Filip Novák|23|1h1m
@@ -3479,6 +3471,7 @@ Javairô Dilrosun|23|0q131e
 Javi Galán|23|0a0b
 Javier Pinola|23|0a0l14
 Jean Djorkaeff|23|00101k
+Jean-Philippe Gbamin|23|0f1h
 Jesús Dátolo|23|091415
 Jorge Marco de Oliveira Moraes|23|0x1a
 Juan Marrero Pérez|23|050e1n
@@ -3500,6 +3493,7 @@ Maksim Romaschenko|23|1h1i
 Marcelinho|23|0u101h
 Marco Ballotta|23|0304
 Marco Höger|23|0v1q
+Marco Palestra|23|060k
 Marco Richter|23|0j0s
 Mariano González|23|030x
 Mario Gila|23|02041n
@@ -3511,6 +3505,8 @@ Max Grün|23|0j0u
 Michael Ball|23|0f0g0n0q
 Michael Eneramo|23|161l
 Michael Folorunsho|23|0709
+Michael Kayode|23|0107
+Michel De Wolf|23|101f
 Michele Di Gregorio|23|0103
 Mika Biereth|23|0m1a
 Mikel Lasa|23|080b1n
@@ -3519,7 +3515,6 @@ Mohamed Ihattaren|23|010g1e
 Mohamed-Ali Cho|23|0b0f1k
 Mounir Obbadi|23|111a1k
 Nicolás Castillo|23|0z1r
-Ola Solbakken|23|0c15
 Omari Hutchinson|23|020k0m
 Ottavio Bianchi|23|020609
 Panagiotis Retsos|23|0v15
@@ -3533,6 +3528,7 @@ Philippe Sandler|23|0q131e1f
 Pierre Issa|23|0k10
 Ramón de la Fuente Leal|23|080a
 Reece Oxford|23|0w0y
+Romano Floriani Mussolini|23|040c
 Ronny Rosenthal|23|0w1g1r
 Rubén Rochina|23|050e
 Serge Gakpé|23|061a
@@ -3542,8 +3538,10 @@ Stephy Mavididi|23|010m
 Steve Marlet|23|000u10
 Stéphane Badji|23|1f1i1l
 Tayfur Havutçu|23|161m
+Taylor Harwood-Bellis|23|0q0r1f
 Terem Moffi|23|0s0x
 Tetê|23|00181d
+Titi Camara|23|0y101g1s
 Tom Boyd|23|0k12
 Tommaso Berni|23|030407
 Tomo Šokota|23|0x0z
@@ -3564,7 +3562,9 @@ Aaron Anselmino|22|0k0p14
 Abdelilah Saber|22|091c
 Abdoulaye Ba|22|0x1m
 Abdul Razak|22|0q0y
+Abdullah Ercan|22|1d1h1m
 Adrián Ortolá|22|050h
+Ahmed Dokhi|22|1b1p1s
 Ahmetcan Kaplan|22|1e1h
 Alberto de la Bella|22|0b15
 Aldo Boffi|22|0206
@@ -3579,7 +3579,7 @@ Artur Moraes|22|0c0z
 Bent Christensen Arensøe|22|151q
 Bernardino Pérez Elizarán|22|0b0e
 Bobby Collins|22|0f12
-Bohdan Mykhaylychenko|22|181f
+Bradley Cross|22|0t1q
 Carlos Bueno|22|0b141c1k
 Christoph Moritz|22|0s1q
 Claudio Husaín|22|090l
@@ -3589,8 +3589,8 @@ Cristiano Lupatelli|22|070c
 Dalbert Henrique|22|0307
 Daley Sinkgraven|22|0v1e
 David Carmo|22|0x15
-David Jurásek|22|0z16
 Davide Di Gennaro|22|0204
+Deniz Gül|22|0x1d
 Derek Kevan|22|0k0q
 Diego Klimowicz|22|0p0u
 Dimitris Pelkas|22|1l1m
@@ -3598,7 +3598,6 @@ Edmundo Suárez|22|080e
 Egil Østenstad|22|0n0q
 Emre Çolak|22|1d1l
 Eyal Berkovic|22|0q0y12
-Ezequiel Fernández|22|0v14
 Fabio Miretti|22|0116
 Federico Mattiello|22|0106
 Filip Benković|22|121h
@@ -3626,7 +3625,6 @@ Jack Harrison|22|070f0o0q
 Jajá Coelho|22|131h
 James Lawrence|22|1e1f
 Javier Farinós|22|030e0h
-Jean-Philippe Gbamin|22|0f1h
 John Bostock|22|0w1i
 John Hansen|22|0104
 John Lundstram|22|0f0n1h
@@ -3651,7 +3649,6 @@ Manuele Blasi|22|0107090c
 Marc Rieper|22|0y12
 Marcel Artelesa|22|101a
 Marcelo Saracchi|22|0l12141d
-Marco Palestra|22|060k
 Marcos Assunção|22|0c0i
 Marcos do Nascimento Teixeira|22|0d1d
 Martín Marculeta|22|0a0b
@@ -3660,10 +3657,10 @@ Matthew Hoppe|22|051j1q
 Matías Soulé|22|010c
 Matías Suárez|22|0l1f
 Mauricio Aros|22|131b
-Michel De Wolf|22|101f
 Michele Pazienza|22|010709
 Mickaël Madar|22|0f1a1k
 Miguel Tendillo|22|0e1n
+Mikel Agu|22|0x1i1r
 Milan Stepanov|22|0x1h1i
 Mouhamadou Dabo|22|000d
 Nick Viergever|22|0g1e
@@ -3682,7 +3679,6 @@ Riccardo Carapellese|22|0102
 Riza Durmisi|22|040i
 Roberto Tricella|22|0103
 Romain Perraud|22|0i11
-Romano Floriani Mussolini|22|040c
 Roy Aitken|22|0r0t12
 Rudi Assauer|22|0p19
 Russell Latapy|22|0n0x
@@ -3699,10 +3695,8 @@ Stefan Klos|22|0n0p
 Steve McMahon|22|0f0q0r1g
 Sylvain N'Diaye|22|10111a
 Sílvio Manuel Pereira|22|0a0z
-Taylor Harwood-Bellis|22|0q0r1f
 Thiago Pitarch|22|0a1n
 Timo Baumgartl|22|0g1q
-Titi Camara|22|0y101g1s
 Tomás Reñones|22|050a
 Toni Lato|22|0e0g
 Toni Martínez|22|0x0y
@@ -3716,7 +3710,7 @@ Volkan Şen|22|1h1i1m
 Walter Meeuws|22|1e1r
 Wilfrid Kaptoum|22|050i
 Youssouf Koné|22|0011
-Abdullah Ercan|21|1d1h1m
+Abdullah Al-Hamdan|21|1b1p
 Adam Aznou|21|050f0j
 Agostino Di Bartolomei|21|020c
 Agustín Rossi|21|141p
@@ -3735,7 +3729,6 @@ Aurelio Milani|21|030607
 Benito Raman|21|1f1q
 Bernd Dreher|21|0j0v
 Bjørn Tore Kvarme|21|0b1g
-Bradley Cross|21|0t1q
 Bryan Rabello|21|0d1n
 Capucho|21|0n0x1c
 Carlo Nash|21|0f0q
@@ -3751,7 +3744,7 @@ David Lombán|21|050e
 David Rocastle|21|0k0m0q
 Davor Vugrinec|21|061h
 Dean Furman|21|0k0n
-Deniz Gül|21|0x1d
+Deivid de Souza|21|1c1m
 Didier Digard|21|0i1k
 Diego Souza|21|0z1s
 Dietmar Kühbauer|21|0b0u
@@ -3763,6 +3756,7 @@ Enrique Mateos|21|0d0i1n
 Erland Johnsen|21|0j0k
 Ernest Muçi|21|161h
 Erwin Vandendaele|21|1f1r
+Esteban Andrés Suárez|21|0a0d
 Fatih Tekke|21|16171h
 Felix Uduokhai|21|0u16
 Ferran Jutglà|21|050e1r
@@ -3802,6 +3796,7 @@ Lorenzo Lucca|21|091e
 Lou Macari|21|0o12
 Luciano Becchio|21|0514
 Lucien Agoumé|21|030d
+Ludovit Reis|21|050s191r
 Luis Pedro Cavanda|21|041d1h
 Mama Samba Baldé|21|001c
 Marc Valiente|21|050d
@@ -3813,7 +3808,6 @@ Mattias Asper|21|0b16
 Maurício dos Santos Nascimento|21|041c
 Michael Robinson|21|0q1g
 Michael Schulz|21|0p19
-Mikel Agu|21|0x1i1r
 Mirko Valdifiori|21|0409
 Mo Johnston|21|0f0n12
 Mohammad Massad|21|1b1p
@@ -3865,11 +3859,11 @@ Ulisses Garcia|21|1019
 Wallace Oliveira dos Santos|21|030k
 Willem Geubbels|21|001a
 Youri Mulder|21|1e1q
+Youssef Chippo|21|0x1b
 Álex Gálvez|21|0h19
 Şener Özbayraklı|21|1d1i1l1m
 Aaron Leya Iseka|20|101f
 Abdisalam Ibrahim|20|0q15
-Abdullah Al-Hamdan|20|1b1p
 Ahmed Kutucu|20|1d1l1q
 Alan McLoughlin|20|0o0r
 Alberto Bigon|20|020409
@@ -3887,7 +3881,9 @@ Bruno Cheyrou|20|10111g
 Bruno N'Gotty|20|0002101k
 Bruno Varela|20|0z1e
 CJ Egan-Riley|20|0q10
+Calvin Verdonk|20|1113
 Carlos Eduardo Ventura|20|0x0z
+Carlos Forbs|20|0q1e1r
 Carlos Manuel|20|0z1c
 Cyril Théréau|20|071f
 Cédric Makiadi|20|0u19
@@ -3896,7 +3892,6 @@ Danilho Doekhi|20|041e
 David Bellion|20|0o0y
 David Cobeño|20|0d1n
 David Fairclough|20|0q1g
-Deivid de Souza|20|1c1m
 Diego Biseswar|20|131e
 Diego Rodríguez Fernández|20|0d0i
 Dimas Teixeira|20|010z101c1m
@@ -3911,7 +3906,6 @@ Enrique Wolff|20|0l1n
 Erik Palmer-Brown|20|0q0x
 Ermes Muccinelli|20|0104
 Espen Baardsen|20|0f0w
-Esteban Andrés Suárez|20|0a0d
 Eugenio Corini|20|0109
 Evander Sno|20|12131e
 Fabian Giefer|20|0v1q
@@ -3924,6 +3918,7 @@ Francesco Tavano|20|070c0e
 Francis Jeffers|20|0f0m0n
 Francisco Sá|20|0l14
 Franck Jurietti|20|00101a
+Franck Songo'o|20|050b
 Fulvio Nesti|20|0307
 Gary Ablett|20|0f1g
 Gary Gillespie|20|121g
@@ -3936,6 +3931,7 @@ Gonzalo Villar del Fraile|20|0c0e
 Gordon Durie|20|0k0n0w
 Gérard Soler|20|111a
 Hamed Junior Traorè|20|0910
+Hans Nicolussi|20|0107
 Haruna Babangida|20|05151e
 Hassan Kadesh|20|1b1s
 Hicham Aboucherouane|20|111p1s
@@ -3968,7 +3964,6 @@ Kévin Malcuit|20|0709111a
 Leonardo Santiago|20|131e
 Lior Refaelov|20|1f1r
 Ljubinko Drulović|20|0x0z
-Ludovit Reis|20|050s191r
 Luis Guilherme|20|0y1c
 Luis Ibáñez|20|141h
 Mal Donaghy|20|0k0o
@@ -4015,6 +4010,7 @@ Santiago Vergini|20|141i
 Saša Zdjelar|20|1517
 Sebastian Langkamp|20|0s19
 Serdar Aziz|20|1d1i1m
+Sergen Yalçın|20|161d1h1m
 Sergio Bernardo Almirón|20|01071a
 Sergio Berti|20|0l14
 Simon Dawkins|20|0r0w
@@ -4025,22 +4021,24 @@ Stéphane Bruey|20|001a
 Sven Vermant|20|1q1r
 Tiago Dantas|20|0j0z
 Tomáš Řepka|20|070y
+Trevor Ford|20|0g0r
 Tunay Torun|20|0s1i1l
 Ufuk Talay|20|1d1i
 Urko Rafael Pardo|20|0515
 Vitor Hugo Franchescoli de Souza|20|071h
 Vratislav Greško|20|030v
 Wallace Fortuna dos Santos|20|041a
+Warner Hahn|20|131e1f
 Yasin Öztekin|20|0p1d1h
 Yohandry Orozco|20|0u1s
 Younousse Sankharé|20|111k
-Youssef Chippo|20|0x1b
 Zeffiro Furiassi|20|0407
 Adriano Pereira da Silva|19|061a
 Alan McInally|19|0j0r12
 Albert Guðmundsson|19|020m0n
 Alberto Grassi|19|0609
 Aleksandar Katai|19|151j
+Ali Benarbia|19|0q1a1k
 Amos Pieper|19|0p19
 Andrea Mandorlini|19|0306
 André Campos Moreira|19|0a0r
@@ -4057,13 +4055,13 @@ Augusto Magli|19|070c
 Benjamin Siegrist|19|0r12
 Bobby Clark|19|0t1g
 Borja López|19|051a
-Calvin Verdonk|19|1113
+CJ dos Santos|19|0z1o
 Carlo Galli|19|02040c
-Carlos Borges|19|0q1e1r
 Carlos Secretário|19|0x1n
 Chris Mavinga|19|1g1j1k
 Christian Dailly|19|0n0y
 Christian Manfredini|19|010407
+Cristian Espinoza|19|0h14
 César Aparecido Rodrigues|19|0304
 Daniel Ginczek|19|0p0u
 Daniel Sjölund|19|0y1g
@@ -4093,18 +4091,19 @@ Fran Sol|19|0h1n
 Francisco Lombardo|19|0l14
 Francisco Molinero|19|0a0i
 Francisco Soares|19|0x15
-Franck Songo'o|19|050b
 Franco Costanzo|19|0l15
 Frank Farina|19|111r
 Gaizka Garitano Aguirre|19|080b
+George Ilenikhena|19|1a1s
 Gianfranco Leoncini|19|0106
 Gianluca Gaetano|19|0609
+Gianpietro Marchetti|19|0106
 Gilles Grimandi|19|0m1a
 Giulio Donati|19|030v
 Glenn Roeder|19|0t0y
+Gordon Hodgson|19|0r1g
 Graham Rix|19|0k0m
 Hamza Rafia|19|0001
-Hans Nicolussi|19|0107
 Hans Nowak|19|0j1q
 Harry Vos|19|0g13
 Hughie Gallacher|19|0k0t
@@ -4130,6 +4129,7 @@ Jordi Figueras Montel|19|0i1n1r
 Jorge da Silva|19|0a0l
 Joseph Alcazar|19|1011
 Josico|19|0h1m
+José Manuel Casado|19|050d
 José Ángel Pozo|19|0q1n
 João Virgínia|19|0f0m0z1c
 Juan Francisco Moreno Fuertes|19|0i1n
@@ -4198,6 +4198,7 @@ Renato Cesarini|19|010l
 Richard Dutruel|19|051k
 Roberto Baronio|19|040607
 Roberto Muzzi|19|040c
+Roberto Piccoli|19|0607
 Roderick Miranda|19|0z15
 Rodrigo Battaglia|19|141c
 Rodrigo Ríos Lozano|19|050d
@@ -4210,25 +4211,27 @@ Sebastian Polter|19|0u191q
 Sergio Araujo|19|0514
 Sergio Cervato|19|0107
 Shaun Goater|19|0o0q
+Simon Tahamata|19|131e
 Souleymane Youla|19|11161f
 Spartaco Landini|19|0309
 Stefano Denswil|19|1e1h1r
 Stephen Makinwa|19|0406
+Thierno Barry|19|0f0h
 Thierry Correia|19|0e1c
 Tiago Tomás|19|0u1c
 Tiberio Guarente|19|060d
 Tolga Ciğerci|19|0u1d1l1m
-Trevor Ford|19|0g0r
 Umberto Colombo|19|0106
 Valentin Eysseric|19|071a
 Víctor Benítez|19|02030c14
 Víctor Unamuno|19|080i
-Warner Hahn|19|131e1f
 Willi Giesemann|19|0j0s0u
+Willy Kambwala|19|0h0o
 Xavi Torres|19|050i
 Yalçın Ayhan|19|1d1l
 Zinédine Machach|19|0910
 Zouhair Feddal|19|0i1c
+Álex Valle|19|0512
 Éric Junior Dina Ebimbe|19|1k1q
 A. J. DeLaGarza|18|1j1o
 Adrian Fein|18|0g0j0s
@@ -4236,13 +4239,13 @@ Adrian Heath|18|0f0q0r
 Aguibou Camara|18|1115
 Ahmed Bahja|18|1b1p1s
 Alfredo Devincenzi|18|030l
-Ali Benarbia|18|0q1a1k
 Allenby Chilton|18|0o1g
 Andoni Gorosabel|18|080b
 André Guy|18|0011
 António Luís Alves Ribeiro Oliveira|18|0i0x1c
 António Sousa|18|0x1c
 Arijon Ibrahimović|18|040j
+Ariza Makukula|18|0d0z
 Arne Engels|18|0y121r
 Basarab Panduru|18|0x0z
 Benito Carbone|18|03090c0r
@@ -4255,14 +4258,12 @@ Brian Deane|18|0y0z
 Bruno Garzena|18|0109
 Bruno Pereirinha|18|041c
 Bruno Pesaola|18|090c0l
-CJ dos Santos|18|0z1o
 Camel Meriem|18|101a
 Carlos Eduardo de Oliveira Alves|18|0x1b
 Casper Tengstedt|18|0z13
 Charlie Nicholas|18|0m12
 Cher Ndour|18|070z161k
 Chris Ikonomidis|18|0406
-Cristian Espinoza|18|0h14
 Danny Fox|18|0f12
 Darren Jackson|18|0t12
 Darren Potter|18|0f1g
@@ -4274,6 +4275,7 @@ Dean Shiels|18|0m0n
 Douglas Franco Teixeira|18|1c1h
 Dujon Sterling|18|0k0n
 Earl Barrett|18|0f0q0r
+El Chadaille Bitshiabu|18|1d1k
 Ernest Libérati|18|1011
 Ernesto Grillo|18|0214
 Fabrice Abriel|18|101k
@@ -4285,12 +4287,11 @@ Florian Jozefzoon|18|0g1e
 Fran González|18|0d1n
 Francisco Antúnez|18|0d0i
 Gabriel Appelt Pires|18|010z
-George Ilenikhena|18|1a1s
 Georgios Efrem|18|0m0n
 Gerardo García León|18|0b0e0h1n
+Giovanni Fabbian|18|0307
 Giuliano Giannichedda|18|0104
 Giulio Migliaccio|18|0607
-Gordon Hodgson|18|0r1g
 Horst Blankenburg|18|0s1e
 Hrvoje Čale|18|0u1h
 Hugo Duro Perales|18|0e1n
@@ -4306,7 +4307,6 @@ John Veldman|18|0g1e
 Johnny Carey|18|0f0o0q1g
 Jon Toral|18|050m0n
 Jorge López Montaña|18|0e0h
-José Manuel Casado|18|050d
 José Milton Melgar|18|0l14
 Joël Piroe|18|0g0y13
 Juan Carlos Rodríguez|18|050a0e
@@ -4357,6 +4357,7 @@ Paul Seguin|18|0u1q
 Paulo Nunes|18|0z1p
 Pedro Barbosa|18|0x1c
 Pedro Mario Álvarez Abrante|18|050a0i
+Philip Zinckernagel|18|151r
 Quique Álvarez|18|050h
 Renato Civelli|18|10111i
 Ricardo Rojas|18|0l0z
@@ -4364,7 +4365,6 @@ Riccardo Sottil|18|0207
 Rinaldo Martino|18|0114
 Rino Marchesi|18|040607
 Robert Navarro|18|05080b1a
-Roberto Piccoli|18|0607
 Rodolfo Volk|18|070c
 Rodrigo Becão|18|021m
 Rodrigo Fabri|18|0a1c1n
@@ -4378,26 +4378,22 @@ Samuel Gigot|18|0410
 Samuel Mbangula|18|0119
 Scott Wootton|18|0o1g
 Sebastian Lletget|18|0y1j
-Sergen Yalçın|18|161d1h1m
-Simon Tahamata|18|131e
 Stefano Borgonovo|18|0207
 Terry Phelan|18|0f0k0q
-Thierno Barry|18|0f0h
 Thomas Nordahl|18|011f
 Tijani Belaïd|18|030g
 Toifilou Maoulida|18|101a
 Tommy Doyle|18|0q0s
 Tony Cottee|18|0f0y
 Tyrone Mears|18|0q0y10
+Víctor Chust|18|0e1n
 Wendel|18|171c
 Wilfried Puis|18|1f1r
 William Vainqueur|18|0c101a
-Willy Kambwala|18|0h0o
 Yannick Djaló|18|0z1c
 Yohan Mollo|18|10171a
 Zvonko Bego|18|0j0v
 Álex Jiménez|18|02071n
-Álex Valle|18|0512
 Ángel Arocha|18|050a
 Édgar Antonio Méndez Ortega|18|0i1n
 Édouard Cissé|18|0y10161a1k
@@ -4414,16 +4410,17 @@ André Breitenreiter|17|0s0u
 André Horta|17|0z15
 Andrés Mendoza|17|101r
 Arcadio Venturi|17|030c
-Ariza Makukula|17|0d0z
 Aydın Yılmaz|17|1d1l
 Basri Dirimlili|17|1d1m
 Bobby Adekanye|17|041g
 Brandon Barker|17|0n0q
 Bruno César|17|0z1c
 Can Bartu|17|04071m
+Can Bozdoğan|17|161q
 Canário|17|0d1n
 Carlo Carcano|17|030609
 Carlos Aranda|17|0d0h1n
+Cedric Mabwati|17|0a0i
 Christian Makoun|17|011o
 Christian Nerlinger|17|0j0n0p
 Christian Perez|17|111a1k
@@ -4441,7 +4438,6 @@ Diego Aguirre|17|070l15
 Domingos Quina|17|0k0y0z
 Doğan Alemdar|17|161l
 Eduard Abazi|17|0q0z
-El Chadaille Bitshiabu|17|1d1k
 Emerson Moisés Costa|17|0a0n0x
 Enrique de Lucas|17|0k1k
 Ernesto Farías|17|0l0x
@@ -4456,12 +4452,11 @@ Frank Swift|17|0q1g
 Franz Hasil|17|131q
 François Brisson|17|0010111k
 Gerald Sibon|17|0g1e
+Gerson Guimarães Junior|17|0a0g
 Gheorghe Craioveanu|17|0b0h
-Gianpietro Marchetti|17|0106
 Gil Bastião Dias|17|070z151a
 Gilles De Bilde|17|0g0r1f
 Gilles Rousset|17|0010
-Giovanni Fabbian|17|0307
 Giuseppe Viani|17|010304
 Grégory Vignal|17|0n1g
 Guillermo Burdisso|17|0c141d
@@ -4512,6 +4507,7 @@ Miguel Ángel Guerrero|17|151n
 Moussa Sylla|17|1a1q
 Nasser Al-Shamrani|17|1b1s
 Nathan Coe|17|030g
+Neraysho Kasanwirjo|17|0n131e
 Nick Marsman|17|131o
 Niels Nkounkou|17|0f10
 Nourdin Boukhari|17|1e1s
@@ -4519,12 +4515,13 @@ Oleksandr Yakovenko|17|071f
 Oriol Rosell|17|051c1j
 Ottavio Bugatti|17|0309
 Ouasim Bouy|17|010s1e
+Paris Brunner|17|0p1a
 Paul Walsh|17|0q0w1g
 Paulo Machado|17|0x15
 Pedro Filipe Mendes|17|1c1n
 Pedro Rebocho|17|0z16
 Peter González|17|0e1n
-Philip Zinckernagel|17|151r
+Peter Houtman|17|131c1r
 Pietro Terracciano|17|0207
 Pruden Sánchez|17|0a1n
 Rafael Iriondo|17|080b0i
@@ -4538,6 +4535,7 @@ Salvador Agra|17|0i0z
 Samuel Grandsir|17|1a1j
 Santiago Vernazza|17|020l
 Savio Nsereko|17|070y
+Saël Kumbedi|17|000u
 Sergio Contreras Pardo|17|101c
 Stephen Henderson|17|0r0y
 Steve Howey|17|0q0t
@@ -4547,9 +4545,11 @@ Thierry Laurey|17|101k
 Tom De Sutter|17|1f1i1r
 Tomáš Jun|17|161h
 Tyler Dibling|17|0f0k
+Vasiliy Danilov|17|1718
 Virgilio Levratto|17|0304
-Víctor Chust|17|0e1n
 Víctor Manuel Fernández Gutiérrez|17|0h1n
+Víctor Valdepeñas|17|071n
+Werner Lorant|17|0p1q
 Wes Foderingham|17|0n0y
 Wesley Gassova|17|0b1p
 Wilfried Dalmat|17|101r
@@ -4584,14 +4584,13 @@ Bernard Mensah|16|0a16
 Bobby Evans|16|0k12
 Bruno Nicolè|16|010c
 Calum Davenport|16|0w0y
-Can Bozdoğan|16|161q
 Carlos Antonio Muñoz Cobo|16|050a
-Cedric Mabwati|16|0a0i
 Cenk Gönen|16|161d
 Cesare Natali|16|0607
 Chad Deering|16|0u191q
 Chris Willock|16|0m0z
 Christian Eduardo Giménez|16|1014
+Christopher Wreh|16|0m1a1b
 Claudio Gomes|16|0g0q1k
 Craig Beattie|16|0n12
 Cristian Ceballos|16|050w
@@ -4600,6 +4599,7 @@ César Peixoto|16|0x0z
 Dani Raba|16|0e0h
 Dani Rodríguez|16|050b
 Daniel Crowley|16|0m0r
+Dave Watson|16|0f0t1g
 David Bates|16|0n0s
 David Remeseiro Salgueiro|16|0e0h
 David Watson|16|0q19
@@ -4627,7 +4627,6 @@ Franco Semioli|16|0307
 Gabriel Schürrer|16|0b15
 Gary Kagelmacher|16|1a1n
 Gary Mackay-Steven|16|121g
-Gerson Guimarães Junior|16|0a0g
 Giovanni Pasquale|16|0103
 Gonzalo Escalante|16|0414
 Gregorio Blasco|16|080l
@@ -4635,6 +4634,7 @@ Guido Gratton|16|03040709
 Guido Vadalá|16|0114
 Hami Mandıralı|16|1h1q
 Ibrahim Al-Shahrani|16|1p1s
+Ilian Iliev|16|0z1i
 Iñigo Díaz de Cerio|16|080b
 Jack Crompton|16|0o0q
 Jagoš Vuković|16|0g15
@@ -4660,6 +4660,7 @@ Jovan Stanković|16|0a10
 João Carvalho|16|0z15
 João Mário Neto Lopes|16|01070x
 Juan Artola|16|0b0d0i1n
+Juan Familia-Castillo|16|0k1e
 Juan José Pizzuti|16|0l14
 Juan Pablo Pino|16|151a1d1p
 Juan Soriano Oropesa|16|0d0i
@@ -4668,6 +4669,8 @@ Jérôme Leroy|16|101k
 Jürgen Röber|16|0j0v19
 Kays Ruiz-Atil|16|00051k
 Kieran Agard|16|0f0m
+Kouadio-Yves Dabila|16|111a
+Lamare Bogarde|16|050r13
 Lampros Choutos|16|03060c15
 Leonardo Suárez|16|0h14
 Lucas Perrin|16|0s10
@@ -4690,21 +4693,18 @@ Miguel Ángel Loayza|16|050l14
 Nayim|16|050w
 Neil Mellor|16|0y1g
 Neil Ruddock|16|0w0y1g
-Neraysho Kasanwirjo|16|0n131e
 Noel Cantwell|16|0o0y
 Nuno Assis|16|0z1c1s
 Olivier Echouafni|16|101a
 Omari Forson|16|0o0w0y
 Oskars Kļava|16|0r0t1a
 Paco Llorente|16|0a1n
-Paris Brunner|16|0p1a
 Patxi Ferreira|16|080a0d0e
 Paulo Nagamura|16|0m1j
 Pedro María Zabalza|16|0508
 Pedro Victor Delmino da Silva|16|0z18
 Pelé|16|020z1a
 Petar Borota|16|0k0x
-Peter Houtman|16|131c1r
 Pietro Fanna|16|010306
 Quique Estebaranz|16|050a0d
 Rafael Marín Zamora|16|090h
@@ -4716,9 +4716,9 @@ Ronnie Simpson|16|0t12
 Ross McCormack|16|0n0r
 Rubén Pereira|16|010414
 Rui Águas|16|0x0z
+Sam Hardy|16|0r1g
 Sam Lammers|16|060g0n
 Sandy Turnbull|16|0o0q
-Saël Kumbedi|16|000u
 Selçuk Yula|16|1d1m
 Serdar Özkan|16|161d1i
 Sergio Porrini|16|0102060n
@@ -4739,8 +4739,6 @@ Vasili Kulkov|16|0x0z17
 Victor Agali|16|101q
 Vinicius Tobias|16|181n
 Vladlen Yurchenko|16|0v18
-Víctor Valdepeñas|16|071n
-Werner Lorant|16|0p1q
 Yannis Anastasiou|16|1e1f
 Yaw Preko|16|1f1m
 Ángel Alarcón|16|050x
@@ -4765,6 +4763,7 @@ Athirson Mazzoli e Oliveira|15|010v
 Augusto Inácio|15|0x1c
 Ayman Azhil|15|0p0v
 Badredine Bouanani|15|0n11
+Barry Venison|15|0t1d1g
 Bekir İrtegün|15|1l1m
 Billy Davies|15|0n0o
 Bojan Djordjic|15|0n0o
@@ -4776,14 +4775,12 @@ Bülent Uygun|15|1h1m
 Carlos Miguel Dias|15|0z15
 Cebrail Makreckis|15|0p0v
 Christian Giménez|15|141n
-Christopher Wreh|15|0m1a1b
 Craig Forrest|15|0k0y
 Cristian Zenoni|15|010206
 Cristóbal Parralo|15|051k
 César Prates|15|1c1d1n
 Daniel Pancu|15|161i
 Dario Bonetti|15|01020c
-Dave Watson|15|0f0t1g
 David Hay|15|0k12
 David Hellebuyck|15|001k
 David Unsworth|15|0f0r0y
@@ -4794,9 +4791,11 @@ Domenico Morfeo|15|02030607
 Dominic Ball|15|0n0w
 Dorian Dervite|15|0w11
 Doug Livingstone|15|0f12
+Dženan Pejčinović|15|0j0u
 Edwin Zoetebier|15|0g13
 Emirhan İlkhan|15|161l
 Emmanuel Mas|15|141h
+Enzo Barrenechea|15|010e0r0z
 Ernesto Cucchiaroni|15|0214
 Erol Bulut|15|151h1i1m
 Eugène Kabongo|15|001f
@@ -4809,6 +4808,7 @@ Federico Insúa|15|141i
 Felipe Lopes|15|0u1f
 Ferdinando Coppola|15|020609
 Fernando Macedo da Silva|15|050a
+Fisayo Dele-Bashiru|15|040q
 Franculino Djú|15|0z1h
 Frank Barson|15|0o0r
 Frank McGarvey|15|121g
@@ -4825,7 +4825,6 @@ Hernâni Jorge Santos Fortes|15|0x15
 Hugo Leal|15|0a0x0z1k
 Hussein Yasser|15|0o0q
 Iarley|15|141n
-Ilian Iliev|15|0z1i
 Ivan Dudić|15|0z1c
 James McCrae|15|0n0o0y
 Jean-Pierre Tokoto|15|101k
@@ -4836,17 +4835,17 @@ Jofre Torrents|15|051e
 John Scales|15|0w1g
 Jonas Martin|15|0i11
 Jonathan Blondel|15|0w1r
+Jonathan Legear|15|151f
 Joos Valgaeren|15|121r
 Jorge Alberto Mendonça|15|050a1c
 José Luis Romero|15|050i
 Juan Carlos Heredia|15|050l0x
-Juan Familia-Castillo|15|0k1e
 Juan Urkizu|15|081n
 Jérémy Berthod|15|001a
+Kaba Diawara|15|0m0y101k
 Kadri Aytaç|15|1d1m
 Kassoum Ouattara|15|161a
 Keith Gillespie|15|0o0t
-Kouadio-Yves Dabila|15|111a
 Laurent Robuschi|15|101a
 Leandro Machado|15|0e1c
 Libero Marchini|15|0407
@@ -4854,6 +4853,7 @@ Lionel Carole|15|0d0z1d
 Lorenzo Pirola|15|0315
 Louis Hon|15|0i1n
 Luciano Chiarugi|15|020709
+Luciano Gondou|15|0l17
 Luis Aguiar|15|0x1c
 Lumor Agbenyenu|15|0x1c
 Manuel Clares|15|050h
@@ -4865,13 +4865,13 @@ Marco Grassi|15|001a
 Marco Kurz|15|0p1q
 Marco Torsiglieri|15|141c
 Mario Frustalupi|15|0304
+Marius Mouandilmadji|15|0x15
 Mark McGhee|15|0s0t12
 Markus Münch|15|0j0v16
 Marley Aké|15|0110
 Martin Kree|15|0p0v
 Martín Satriano|15|0003
 Massimo Mauro|15|0109
-Matías Lequi|15|040a0l
 Mehmet Batdal|15|1d1l
 Michael Gray|15|0o12
 Michael Klukowski|15|111r
@@ -4879,8 +4879,10 @@ Michael Lumb|15|1317
 Michał Karbownik|15|151l
 Michele Serena|15|0103070a
 Mick Channon|15|0q0t
+Mika Mármol|15|0513
 Mike Zonneveld|15|0g1e
 Mirsad Hibić|15|0a0d
+Mo Camara|15|1112
 Mohamed Bangura|15|121l
 Mohammed Gargo|15|0j0p
 Moussa Saïb|15|0e0w1a1p
@@ -4896,6 +4898,7 @@ Omari Kellyman|15|0k0r
 Onur Bulut|15|161l
 Ovidiu Petre|15|1d1p
 Pascal Nouma|15|1011161k
+Pasquale Vivolo|15|0104
 Pat Nevin|15|0f0k
 Patrick Lodewijks|15|0g13
 Patrick Paauwe|15|0g13
@@ -4912,10 +4915,10 @@ Renato Buso|15|01040709
 Riza Lushta|15|0109
 Robert Prytz|15|060n
 Robert Špehar|15|1a1c1d1r
+Roberto Olabe del Arco|15|0a0b
 Robinio Vaz|15|0c10
 Rogério Oliveira da Silva|15|010u
 Ruud Boffin|15|0g0y
-Sam Hardy|15|0r1g
 Samuel Okunowo|15|050z
 Sean Steur|15|0t1e
 Sebastián Rambert|15|030l14
@@ -4928,7 +4931,6 @@ Sébastien Puygrenier|15|171a
 Theo Lucius|15|0g13
 Tommy Coyne|15|0y12
 Tonel|15|0x1c
-Vasiliy Danilov|15|1718
 Walter Gómez|15|020l
 Weldon Santos de Andrade|15|0z1p
 Xavier Mbuyamba|15|050k
@@ -4945,9 +4947,9 @@ Alan Brazil|14|0o0w
 Alan Thompson|14|0r0t12
 Albert Scanlon|14|0o0t
 Alberto Bertuccelli|14|010c
+Aleksandar Stanković|14|031r
 Antonio Rosati|14|0709
 Augustine Ahinful|14|0p1h
-Barry Venison|14|0t1d1g
 Batuhan Karadeniz|14|161h
 Benoît Cauet|14|03101k
 Berke Özer|14|111m
@@ -4965,12 +4967,12 @@ Deniz Yılmaz|14|0j1h1i
 Diego Rivas|14|0a0b
 Dominick Drexler|14|0v1q
 Dominik Reinhardt|14|0j0v
+Don Hutchison|14|0f0y1g
 Edgar Chadwick|14|0f1g
 Eduardo Ricagni|14|010214
 Emanuele Belardi|14|0109
 Emílio Peixe|14|0d0x0z1c
 Enrico Canfari|14|0102
-Enzo Barrenechea|14|010e0r0z
 Eric Oelschlägel|14|0p19
 Ernest Poku|14|0v16
 Evan Williams|14|0r12
@@ -4981,7 +4983,6 @@ Farès Bahlouli|14|00111a
 Fatih Sonkaya|14|0x16
 Ferhat Öztorun|14|1d1h1l
 Fernando Vega|14|0d0i
-Fisayo Dele-Bashiru|14|040q
 Flavio Emoli|14|0109
 Francesco Baiano|14|0709
 Francesco Colonnese|14|0304090c
@@ -5011,6 +5012,7 @@ Ihaab Boussefi|14|1p1s
 Ion Nunweiller|14|1i1m
 Isak Hansen-Aarøen|14|0o19
 Isidro Sánchez García-Figueras|14|0i1n
+James Scanlon|14|0m0o
 Jan Sørensen|14|131e1r
 Janek Sternberg|14|0s19
 Jani Atanasov|14|031i
@@ -5021,7 +5023,6 @@ Jesús Landáburu|14|050a
 John Jairo Tréllez|14|141b
 John Spencer|14|0f0k0n
 Jonathan Fabbro|14|0l14
-Jonathan Legear|14|151f
 Jordi Mboula|14|051a
 Jorge Casado|14|0i1n
 Joseph Dines|14|0m1g
@@ -5035,27 +5036,23 @@ Jérôme Alonzo|14|101k
 József Viola|14|01030607
 Jørgen Leschly Sørensen|14|0206
 Jürgen Groh|14|0s1h
-Kaba Diawara|14|0m0y101k
 Khalid Sinouh|14|0g0s
-Lamare Bogarde|14|050r13
 Laurent Delorge|14|1e1f
+Lawrence Vigouroux|14|0w1g
 Les Allen|14|0k0w
 Lorenzo Amoruso|14|070n
-Luciano Gondou|14|0l17
 Luiz Alberto da Silva Oliveira|14|0b14
 Manuel Herrera Yagüe|14|0i1n
 Marc Gual|14|050d
-Marius Mouandilmadji|14|0x15
 Mark Walters|14|0n0r1g
 Martin Samuelsen|14|0q0y
 Marzouk Al-Otaibi|14|1p1s
+Matías Lequi|14|040a0l
 Matías Rojas|14|0l1o
 Mauricio Taricco|14|0i0w0y
 Michal Papadopulos|14|0m0v
 Miguel Ángel Lozano|14|050i
-Mika Mármol|14|0513
 Minas Hantzidis|14|0v15
-Mo Camara|14|1112
 Moses Ashikodi|14|0n0y
 Mouhamadou-Naby Sarr|14|001c
 Muhammed Cham|14|0u1h
@@ -5064,12 +5061,12 @@ Murdo MacLeod|14|0p12
 Münir Mercan|14|1m1q
 Nano Rivas|14|0a0i
 Nico Rijnders|14|1e1r
+Nikola Lazetić|14|041m
 Oktay Derelioğlu|14|161h1m
 Ondřej Mazuch|14|071f
 Onésimo Sánchez|14|050d
 Paolo Tramezzani|14|03060w
 Pasquale Padalino|14|0307
-Pasquale Vivolo|14|0104
 Patrice Luzi|14|1a1g
 Patrick Blondeau|14|101a
 Patrick Mainka|14|0p19
@@ -5087,7 +5084,6 @@ Robbie Slater|14|0y1f
 Robert Fleck|14|0k0n
 Robert Glatzel|14|0s0u
 Robertas Poškus|14|0s17
-Roberto Olabe del Arco|14|0a0b
 Roberto Ríos|14|080i
 Rodrigo Defendi|14|0c0w
 Roger Magnusson|14|0110
@@ -5118,11 +5114,13 @@ Tote|14|0a0i0z1n
 Tschen La Ling|14|10131e
 Uğur Uçar|14|1d1l
 Veliče Šumulikoski|14|171i
+Viljami Sinisalo|14|0r12
 Walter Gaitán|14|0h14
 Warmed Omari|14|000s
 Willi Neuberger|14|0p19
 Xavi Quintillà|14|050h
 Yves Makabu-Makalambay|14|0g0k
+Zachary Athekame|14|0002
 Zorhan Bassong|14|111f
 Ömer Erdoğan|14|1d1i
 Özer Hurmacı|14|1h1i1m
@@ -5135,16 +5133,17 @@ Adama Boiro|13|080y
 Agostinho|13|0d1k1n
 Agustín Elduayen|13|0a0b
 Ahmet Yıldırım|13|161d1m
+Aladji Bamba|13|0t1a
 Alain Goma|13|0t1k
 Alain Moizan|13|001a
 Alan Hudson|13|0k0m
 Alan Stubbs|13|0f12
 Albert Emon|13|00101a
 Albert Streit|13|0s0u1q
+Alberto Baio|13|010x
 Alcides Silveira|13|0514
 Alec Chamberlain|13|0f0k1g
 Alejandro Marqués|13|0105
-Aleksandar Stanković|13|031r
 Alex Scott|13|0f0n
 Alexander Robertson|13|0o0q
 Ali Tandoğan|13|161i
@@ -5191,7 +5190,6 @@ Diego Cagna|13|0h14
 Diego Falcinelli|13|0307
 Dimitrios Eleftheropoulos|13|020c15
 Domenico Marocchino|13|0106
-Don Hutchison|13|0f0y1g
 Duncan McKenzie|13|0f0k1f
 Dálcio Gomes|13|0n0z
 Eduardo Luís|13|0x0z
@@ -5230,6 +5228,7 @@ Gladstone Pereira della Valentina|13|011c
 Glenn Helder|13|0m0z
 Grigoris Georgatos|13|0315
 Gustavo Barros Schelotto|13|0h14
+Gökçek Vederson|13|1i1m
 Henri Stambouli|13|101a
 Herbert Burgess|13|0o0q
 Hugo Porfírio|13|0y0z1c1p
@@ -5244,7 +5243,6 @@ Iván Jaime|13|0e0x
 Iván Pérez Muñoz|13|0i1n
 Jake Madden|13|0w12
 James McConnell|13|1e1g
-James Scanlon|13|0m0o
 Javi Guerrero|13|0a1n
 Jayden Braaf|13|0p0q
 Jean Baeza|13|001a
@@ -5263,13 +5261,13 @@ José Ramón Esnaola|13|0b0i
 Juan Carlos Carcedo|13|0a0d1k
 Juary|13|030x
 Julian Palmieri|13|0011
+Ken Monkou|13|0k13
 Kenny Swain|13|0k0r
 Kevin Amuneke|13|0x0z
 Kevin Kelsy|13|0n18
 Kevin MacDonald|13|0n1g
 Klaus Täuber|13|0v1q
 Kristijan Belic|13|0y15
-Lawrence Vigouroux|13|0w1g
 Leandro González Pirez|13|0l1o
 Len Shackleton|13|0m0t
 Lewis Dobbin|13|0f0r
@@ -5295,6 +5293,7 @@ Mark Pembridge|13|0f0z
 Massimo Marazzina|13|030c
 Matt Moussilou|13|1011
 Matías Abelairas|13|0l0n
+Max Vieri|13|0109
 Mehmet Akgün|13|0p16
 Michael Lamey|13|0g1e
 Mikey Moore|13|0n0w
@@ -5306,7 +5305,7 @@ Naim Kryeziu|13|090c
 Nathan Oduwa|13|0n0w
 Nicky Maynard|13|0m0y
 Nicolás Freire|13|151o
-Nikola Lazetić|13|041m
+Noham Kamara|13|001k
 Okan Kocuk|13|1d1i
 Oladapo Afolayan|13|0k0y
 Oscar Ahumada|13|0l0u
@@ -5319,8 +5318,11 @@ Petros Matheus dos Santos Araujo|13|0i1p
 Prince-Désir Gouano|13|0106
 Rachid Tiberkanine|13|0v1e
 Ray Clarke|13|0t0w1e1r
+Ray Wood|13|0o0t
+Razundara Tjikuzu|13|191h1l
 Raúl Moro|13|04051e
 Ricardo Serna|13|050d
+Richard Daddy Owubokiri|13|0z1b
 Rob Jones|13|0y1g
 Robert Flores|13|0h0l
 Roberto Trotta|13|0c0l
@@ -5334,10 +5336,12 @@ Sebastiano Siviglia|13|04060c
 Sebastián Ribas|13|030l1a1c
 Sefa Yılmaz|13|0u1h
 Senne Lynen|13|191r
+Sergio Marcos González|13|0a0h
 Serkan Balcı|13|1h1m
 Sezer Öztürk|13|0v161l1m
 Shaqueel van Persie|13|0q131m
 Soner Aydoğdu|13|1h1i1l
+Sotirios Alexandropoulos|13|151c
 Souza|13|0w0x
 Stefano Desideri|13|030c
 Steve Mokone|13|050e10
@@ -5358,13 +5362,12 @@ Ufuk Ceylan|13|1d1l
 Ulysses Llanez|13|0u1j
 Umut Bozok|13|1h1l
 Umut Nayir|13|161h1i1m
-Viljami Sinisalo|13|0r12
 Willie Maley|13|0q12
 Yasin Özcan|13|0r161f
 Yeso Amalfi|13|10141a
 Yusuf Akçiçek|13|1b1m
+Yusuf Erdoğan|13|1h1i
 Yusuf Sari|13|101h1l
-Zachary Athekame|13|0002
 Zafer Biryol|13|161i1m
 Àlex Carbonell|13|050e
 Álvaro Novo|13|0a0b
@@ -5372,8 +5375,6 @@ Zafer Biryol|13|161i1m
 İbrahim Akın|13|161l
 Şükrü Gülesin|13|04161d
 Adick Koot|12|0g11
-Aladji Bamba|12|0t1a
-Alberto Baio|12|010x
 Alberto Di Chiara|12|070c
 Aldo Bet|12|02030c
 Aldo Cevenini|12|0203
@@ -5393,7 +5394,6 @@ Bandiougou Fadiga|12|151k
 Bartol Franjić|12|0u18
 Batista Mendy|12|0d1h
 Beniamino Di Giacomo|12|0309
-Benjamin Howard Baker|12|0f0k1g
 Berat Özdemir|12|1h1l
 Bert Freeman|12|0f0m0r
 Bilal Kısa|12|1d1i1m
@@ -5402,15 +5402,18 @@ Bortolo Mutti|12|0306
 Bruno Germain|12|101k
 Can Arat|12|1l1m
 Carlos Diarte|12|0e0i
+Carlos Morete|12|0d0l14
 Charles Takyi|12|0s1q
 Christoph Knasmüllner|12|030j
 Cláudio Pitbull|12|0x1s
 Cristian Raúl Ledesma|12|0l0s15
 Daishawn Redan|12|0k1e
 Daniel Fernández Artola|12|0513
+Dave Mitchell|12|0k0n0t13
 David Burrows|12|0f0y1g
+David Lopes|12|0x1j
 David Sommeil|12|0q10
-Devis Vásquez|12|020c
+Devis Vásquez|12|020c16
 Edoardo Mariani|12|0204
 Ellis Simms|12|0f0q
 Emanuele Del Vecchio|12|020914
@@ -5429,7 +5432,6 @@ Giorgio Rossano|12|0102
 Giovanni Fanello|12|0209
 Gonçalo Cardoso|12|0i0y
 Género Zeefuik|12|0g1e
-Gökçek Vederson|12|1i1m
 Hamadi Al Ghaddioui|12|0p0v
 Harrison Ashby|12|0t0y
 Harry Bradshaw|12|0w0y1g
@@ -5468,9 +5470,9 @@ Juan Pablo Caffa|12|0i14
 Juanma|12|0h0i
 Julio Alberto Zamora|12|0d0l
 Julián Carranza|12|131o
+Justin Njinmah|12|0p19
 Jérôme Bonnissel|12|0n10
 Július Korostelev|12|0106
-Ken Monkou|12|0k13
 Knut Reinhardt|12|0p0v
 Koba Leïn Koindredi|12|0e1c
 Kosi Saka|12|0p0s
@@ -5487,7 +5489,6 @@ Mascarenhas|12|0z1c
 Massimo Paganin|12|030607
 Matteo Dams|12|0g1r
 Maurizio Iorio|12|03070c
-Max Vieri|12|0109
 Michele Somma|12|010c
 Mike Duxbury|12|0f0o
 Mike Marsh|12|0y1d1g
@@ -5500,7 +5501,6 @@ Mustafa Sarp|12|1d1i1l
 Nando Yosu|12|080e
 Nathan Trott|12|0e0y
 Nenad Lalatović|12|0u18
-Noham Kamara|12|001k
 Nuno André Coelho|12|0x1c
 Olivier Bernard|12|000n0t
 Orhan Ak|12|1d1l
@@ -5511,13 +5511,11 @@ Pierre Pleimelding|12|111a
 Piá|12|0609
 Pop Robson|12|0f0k0t0y
 Radmilo Mihajlović|12|0j1q
-Ray Wood|12|0o0t
 Rayane Bounida|12|1e1f
-Razundara Tjikuzu|12|191h1l
 Reagy Ofosu|12|0s1i
 René Eijkelkamp|12|0g1q1r
-Richard Daddy Owubokiri|12|0z1b
 Richard Hughes|12|060m
+Rob van Dijk|12|0g13
 Rodney Kongolo|12|0q13
 Rodrigo Archubi|12|0l15
 Roger Mendy|12|1a1p
@@ -5528,11 +5526,9 @@ Salvatore Fresi|12|01030709
 Serafín Aedo|12|0i0l
 Sercan Yıldırım|12|1d1i
 Sergio Clerici|12|04060709
-Sergio Marcos González|12|0a0h
 Serhiy Scherbakov|12|181c
 Simone Loria|12|01060c
 Sixto Peralta|12|030l
-Sotirios Alexandropoulos|12|151c
 Steinar Nilsen|12|0209
 Stevan Ostojić|12|1a1m
 Syarhey Herasimets|12|1718
@@ -5552,16 +5548,18 @@ William Aitken|12|010n0t
 Willo Flood|12|0q12
 Xavier Amaechi|12|0m0s
 Yony González|12|0z1j
+Yordi|12|0a0d
 Youri Regeer|12|191e
 Youssef Chermiti|12|0f0n1c
-Yusuf Erdoğan|12|1h1i
 Yusuf Şimşek|12|161i1m
 Zeki Yavru|12|1h1i
+Zizi Roberts|12|0215
 Çağlar Birinci|12|1d1h
 Óscar Téllez|12|0e0h
 Ömer Rıza|12|0m0y1h
 Adam Bareiro|11|0l14
 Adriano Rossato|11|0b0x
+Albert Stubbins|11|0t1g
 Alberto Matxinbarrena Aguirrebengoa|11|0b1n
 Alberto Perea|11|050a
 Alexander Bade|11|0p0s
@@ -5578,6 +5576,7 @@ Aykut Akgün|11|1h1i
 Beka Vachiberadze|11|0i18
 Ben Sheaf|11|0m0y
 Benjamin Goller|11|191q
+Benjamin Howard Baker|11|0f0k1g
 Berasaluce|11|0b1n
 Bernard Pardo|11|10111k
 Bob Benson|11|0m0t
@@ -5587,7 +5586,6 @@ Bradley Orr|11|0f0t
 Bruno Rodriguez|11|1a1k
 Burak Kaplan|11|0v16
 Bálint Bajner|11|0p0y
-Carlos Morete|11|0d0l14
 Carlos Ponck|11|0z1l
 Cedric van der Gun|11|0p1e
 Christopher Buchtmann|11|0p1g
@@ -5597,9 +5595,7 @@ Colin Coosemans|11|1f1r
 Cyrille Pouget|11|101k
 Dave Bacuzzi|11|0m0q
 Dave Hickson|11|0f0r1g
-Dave Mitchell|11|0k0n0t13
 David Córcoles|11|050e
-David Lopes|11|0x1j
 David Webb|11|0k0y
 Denis Epstein|11|0v15
 Dennis Șerban|11|0e0h
@@ -5683,7 +5679,6 @@ Juan Lozano|11|1f1n
 Juan Vairo|11|010l14
 Jules Bigot|11|1011
 Julián Ruete|11|080a1n
-Justin Njinmah|11|0p19
 János Biri|11|0x0z
 Karim Bridji|11|1e1f
 Ken McNaught|11|0f0q0r
@@ -5708,6 +5703,7 @@ Marco Ezio Fossati|11|0203
 Marco Pellegrino|11|0214
 Marco Zanchi|11|0106
 Mario Inchausti|11|0i1n
+Mateo Pellegrino|11|0714
 Mehmet Yozgatlı|11|161d1m
 Mehmet-Can Aydın|11|1h1q
 Michael Hughes|11|0q0y
@@ -5728,6 +5724,7 @@ Ozan Kökcü|11|131i
 Oğulcan Çağlayan|11|1d1i
 Pasi Rautiainen|11|0j19
 Pasquale Bruno|11|0107
+Pat Van Den Hauwe|11|0f0w
 Paul Bodin|11|0k0t
 Paul Bracewell|11|0f0t
 Paul Goddard|11|0t0y
@@ -5736,6 +5733,7 @@ Pietro Carmignani|11|010709
 Pol García|11|0105
 Rafael Obrador|11|0z1n
 Raffaele Ametrano|11|0109
+Ray Bowden|11|0m0t
 Raymond Atteveld|11|0f0y
 Renato Marin|11|0c1k
 René Bihel|11|1011
@@ -5743,7 +5741,6 @@ Ricardo Noir|11|0514
 Riccardo Bonetto|11|0104
 Richard Sánchez|11|0a1j
 Rob Wielaert|11|0g1e
-Rob van Dijk|11|0g13
 Robbie Ure|11|0d0n1f
 Roberto Bordin|11|0609
 Roberto Etxebarria Arruti|11|080b
@@ -5795,8 +5792,6 @@ William Prunier|11|090o10
 Willie Stevenson|11|0n1g
 Willie Young|11|0m0w
 Xavier Gravelaine|11|101a1k
-Yordi|11|0a0d
-Zizi Roberts|11|0215
 Çağdaş Atan|11|161h
 Ömer Faruk Beyaz|11|1l1m
 Abdulrahman Al-Qahtani|10|1p1s
@@ -5806,7 +5801,6 @@ Adriano Bertaccini|10|1f1r
 Afonso Moreira|10|000v1c
 Ahmed Sharahili|10|1b1s
 Alan Davies|10|0o0t
-Albert Stubbins|10|0t1g
 Albert Vanucci|10|101a
 Alberto Fontana|10|030609
 Alberto Piccinini|10|01020c
@@ -5876,6 +5870,7 @@ Erdem Özgenç|10|1i1m
 Erik Kuld Jensen|10|001011
 Ernesto Mastrángelo|10|0l14
 Evaristo Barrera|10|0409
+Eyüp Aydin|10|0j1d
 Fabrice Fernandes|10|0n10
 Fabrice Fiorèse|10|00101k
 Fabrice Moreau|10|101k
@@ -5886,6 +5881,7 @@ Fernando Argila|10|050a
 Fernando Martínez Perales|10|0d0e
 Fernando Viola|10|0104
 Feyyaz Uçar|10|161m
+Flávio Nazinho|10|1a1c
 Frank Pingel|10|0t111i1m
 Frank Roberts|10|0q0y
 Fred Kennedy|10|0f0o
@@ -5987,7 +5983,6 @@ Oliviero Vojak|10|0109
 Orkan Çınar|10|0u16
 Orkun Uşak|10|1d1l
 Osama Chtiba|10|1p1s
-Pat Van Den Hauwe|10|0f0w
 Paul Stewart|10|0q0w1g
 Paulo Costinha|10|0x1c
 Pedro González Martínez|10|0a0d
@@ -5996,8 +5991,8 @@ Phil Chisnall|10|0o1g
 Pierre Dréossi|10|111k
 Piet van der Kuil|10|0g1e
 Rafael Ramos|10|0z1c
+Ralph Milne|10|0o0y
 Rasim Kara|10|161i
-Ray Bowden|10|0m0t
 Raymond Victoria|10|0j13
 Ricardo Ribeiro Fernandes|10|0x1c
 Roberto Rambaudi|10|0406
@@ -6124,11 +6119,9 @@ Erman Kılıç|9|1d1l
 Erminio Favalli|9|0103
 Erminio Rullo|9|0309
 Erol Erdal Alkan|9|1e1l
-Eyüp Aydin|9|0j1d
 Fabrizio Ferron|9|020306
 Fernando Nélson|9|0r0x1c
 Filipe Gomes|9|070c
-Flávio Nazinho|9|1a1c
 Francesco Antonucci|9|1a1e1f
 Francesco Mancini|9|0409
 Francesco Rier|9|0104
@@ -6181,6 +6174,7 @@ Jimmy Jackson|9|0m0n0t0y
 Jimmy Payne|9|0f1g
 Jock Dodds|9|0f0o
 Joe Cassidy|9|0o0q12
+Joe Haverty|9|0m12
 John Bailey|9|0f0t
 Jorginho Paulista|9|0g14
 Jos Volders|9|1f1r
@@ -6198,8 +6192,10 @@ Julián Rubio|9|050d
 Justin Eilers|9|0u19
 János Aknai|9|0e10
 Kadir Özcan|9|1d1h
+Kazımcan Karataş|9|1d1l
 Keke Topp|9|191q
 Kenny Dyer|9|0m0w
+Kieran Morrison|9|0o1g
 Klaus Matischak|9|191q
 Lamberto Leonardi|9|01060c
 Leandro Bonfim|9|0g0x1s
@@ -6239,12 +6235,14 @@ Muhammed Emin Sarıkaya|9|1i1l
 Murat Hacıoğlu|9|1i1m
 Narciso Soldan|9|0203
 Necmi Perekli|9|161h
+Nicola Caccia|9|0609
 Nigel Spackman|9|0k0n1g
 Nuno Miguel Prata Coelho|9|0x0z
 Ole Pohlmann|9|0p0u
 Oleksandr Spivak|9|1718
 Omar da Fonseca|9|1a1k
 Pascal Testroet|9|191q
+Patricio Escobal|9|0a1n
 Patricio Toranzo|9|050l
 Patrick Drewes|9|0p0u
 Peter Lübeke|9|0s1e
@@ -6256,7 +6254,6 @@ Pierre Vermeulen|9|131k
 Pietro Buscaglia|9|0204
 Pietro Ghedin|9|0407
 Pietro Grosso|9|020c
-Ralph Milne|9|0o0y
 Raúl Conti|9|01060l1a
 Robert Smyth McColl|9|0n0t
 Rodrigo Conceição|9|0x0z
@@ -6264,6 +6261,7 @@ Roy Präger|9|0s0u
 Sadık Çiftpınar|9|1d1m
 Samassi Abou|9|000y
 Savino Bellini|9|010203
+Saïmon Bouabré|9|1a1b
 Sebastián Prediger|9|0x14
 Serdar Kulbilge|9|1i1m
 Sergio Pellizzaro|9|03060c
@@ -6280,6 +6278,7 @@ Sébastien Pérez|9|101d
 Sérgio Ricardo Messias Neves|9|1b1m1s
 Tamer Tuna|9|161d1h1i
 Tayfur Bingöl|9|161i
+Taylan Bulut|9|0v161q
 Thomas Kroth|9|0p0s
 Thorsten Legat|9|191q
 Tom Chorlton|9|0o1g
@@ -6306,7 +6305,6 @@ Yusuf Kabadayı|9|0j1q
 Zoran Njeguš|9|0a0d
 Zépiqueno Redmond|9|0r13
 Árpád Fazekas|9|0j1f
-Éric Cubilier|9|1a1k
 Óscar Arpón|9|050i
 Úmaro Embaló|9|0z1a
 İlyas Tüfekçi|9|1d1m1q
@@ -6316,14 +6314,12 @@ Adedire Mebude|8|0n0q0s
 Ademipo Odubeko|8|0o0q0y
 Ahmed Ba Masoud|8|1b1s
 Akande Ajide|8|020c
-Alan Harper|8|0f0q1g
 Alberto Ginulfi|8|070c
 Alberto Pérez Zabala|8|080a
 Aleksandar Ilić|8|1f1r
 Alessandro Zamperini|8|040c0y
 Alex Cropley|8|0m0r0t
 Alex Forsyth|8|0m0n0o
-Alex Stevenson|8|0f0n
 Alexander Laas|8|0s0u
 Alf Hanson|8|0k0q1g
 Alfon|8|0d0h
@@ -6342,6 +6338,7 @@ Antonio Reyes González|8|0h0i
 Antonio Rigamonti|8|0206
 Antoñito|8|0d0i
 Archie Macaulay|8|0m0n0y
+Archie McPherson|8|0n1g
 Armando Madonna|8|0406
 Armando Tre Re|8|090c
 Arturo Chini Ludueña|8|040c
@@ -6407,7 +6404,6 @@ Francisco Santiago Reyes|8|0a0l
 Franco Superchi|8|070c
 Frank Barrett|8|0o0q
 Frank Bradshaw|8|0f0m
-Fred Geary|8|0f1g
 Fred Pagnam|8|0m1g
 Frédéric Peiremans|8|0b1f
 Félix Huete|8|0a1n
@@ -6444,7 +6440,6 @@ Jiménez|8|050i
 Joaquín Parra|8|0a0i1n
 Jochen Seitz|8|0s1q
 Joe Allon|8|0k0t
-Joe Haverty|8|0m12
 John Cameron|8|0f0w
 John Phillips|8|0k0r
 Johnny Gorman|8|0o0q
@@ -6456,12 +6451,13 @@ José María Quevedo|8|0a0d
 Juan Carlos Gómez Diaz|8|0a0d
 Juan José Maqueda|8|0e1n
 Juan de Cárcer|8|0a1n
+Julio Díaz|8|0a0d
 Jürgen Schütz|8|0c0p
 Jürgen Wegmann|8|0j0p1q
-Kazımcan Karataş|8|1d1l
 Kevin Hitchcock|8|0k0y
-Kieran Morrison|8|0o1g
+Lambert Verdonk|8|0g10
 Leigh Richmond Roose|8|0f0m0r12
+Les Sealey|8|0o0r0y
 Lewis Gibson|8|0f0t
 Lorenzo Morón Vizcaíno|8|0d0i
 Louis Page|8|0f0o
@@ -6507,7 +6503,6 @@ Mustafa Yücedağ|8|1d1e1m
 Myles Beerman|8|0n0q
 Mário Tilico|8|0a1s
 Mülayim Erdem|8|1d1l
-Nicola Caccia|8|0609
 Nordin Jbari|8|1f1r
 Oliver Jürgens|8|030c
 Oscar Basso|8|030l
@@ -6524,6 +6519,7 @@ Peter Beagrie|8|0f0q
 Peter Ressel|8|0g131f
 Predrag Stevanović|8|191q
 Rafael Alsúa|8|0b0e1n
+Ralph Brand|8|0n0q
 Raoul Bortoletto|8|070c
 Ray Bloomfield|8|0m0r
 Raşit Çetiner|8|1d1m
@@ -6534,7 +6530,6 @@ Ron Tindall|8|0k0y
 Rufo Emiliano Verga|8|020407
 Sam Byrne|8|0f0o
 Saër Sène|8|0j1k
-Saïmon Bouabré|8|1a1b
 Sebastián Rusculleda|8|141e
 Sergei Podpaly|8|1718
 Sergio Carpanesi|8|070c
@@ -6546,7 +6541,6 @@ Stuart Findlay|8|0t12
 Stéphane Mahé|8|121k
 Sébastien Carole|8|0y1a
 Sébastien Faure|8|000n
-Taylan Bulut|8|0v161q
 Thomas Hengen|8|0p0u16
 Thomas Reid|8|0o1g
 Tiago Casasola|8|040c
@@ -6567,14 +6561,17 @@ Yannick Quesnel|8|0z101a
 Yoann Etienne|8|1a1r
 Yves Chauveau|8|001a
 Zoilo Canavery|8|0l14
+Éric Cubilier|8|1a1k
 İlyas Kahraman|8|1d1i1l
 İsmail Güldüren|8|1i1m
 Ahmed Al-Fraidi|7|1b1p1s
 Alan Foggon|7|0o0t
+Alan Harper|7|0f0q1g
 Alberto Malusci|7|0710
 Alberto Quadri|7|0304
 Aldo Borel|7|0107
 Alex Steel|7|050q0w
+Alex Stevenson|7|0f0n
 Ali Lukunku|7|111a1d
 Alioune Touré|7|0q1k
 Alisson Santos|7|091c
@@ -6592,7 +6589,6 @@ Antonio Tempestilli|7|030c
 António Dias Teixeira|7|0x0z
 Anıl Karaer|7|1d1i
 Aparecido Lima|7|1p1s
-Archie McPherson|7|0n1g
 Armando Diena|7|0103
 Arthur Goddard|7|0q1g
 Bahtiyar Yorulmaz|7|1i1m
@@ -6607,7 +6603,6 @@ Billy Cook|7|0f12
 Billy Dodds|7|0k0n
 Billy Hartill|7|0f1g
 Bjarne Thoelke|7|0s0u
-Bobby Mimms|7|0f0q0w
 Bobby Parker|7|0f0n
 Carlo Petrini|7|020c
 Carlos Manuel da Silva Cunha|7|0z1n
@@ -6636,6 +6631,7 @@ Emanuel Bentil|7|0j1j
 Emanuele Pesaresi|7|04090z
 Emrah Eren|7|1d1h
 Engin İpekoğlu|7|161m
+Enrico Alberto|7|001a
 Enrico Cucchi|7|0307
 Enrique Morán|7|050a0i
 Enrique Villalba|7|0l1f
@@ -6653,6 +6649,7 @@ Fausto Pizzi|7|0309
 Faysal El Idrissi|7|111p
 Felice Evacuo|7|0407
 Ferdi Elmas|7|1d1e
+Fernando Mendes|7|0x0z1c
 Fernando Quintanilla|7|080i
 Filippo Cavalli|7|0103
 Florencio Caffaratti|7|050l
@@ -6664,6 +6661,7 @@ Franco Zaglio|7|03040c
 Frank Brett|7|0o0r
 Frank Knowles|7|0o0q
 Frank Mann|7|0o0q0r
+Fred Geary|7|0f1g
 Fábio Ferreira|7|0k1c
 Gaetano Fontana|7|0709
 Galip Kulaksızoğlu|7|1d1m
@@ -6684,7 +6682,6 @@ Giuliano Fortunato|7|0204
 Giuliano Musiello|7|01060c
 Giuseppe Torriani|7|0102
 Gonzalo Marzá|7|0h1n
-Graham Stuart|7|0f0k
 Guido Onor|7|0104
 Gyula Nagy|7|0710
 Güvenç Kurtar|7|161i
@@ -6701,6 +6698,7 @@ Ian Feuer|7|0y1r
 Imre Varadi|7|0f0q0t
 Innocent Hamga|7|0510
 Italo Acconcia|7|070c
+Ivan Brnić|7|151l
 Ivo Šuprina|7|0009
 Jack Angus|7|0f0m0q
 Jack Bell|7|0f12
@@ -6732,18 +6730,15 @@ Juan Carlos Morrone|7|0407
 Juan José Estella|7|050d
 Juan Larios|7|050d0q
 Julio César Toresani|7|0l14
-Julio Díaz|7|0a0d
 Júlio Regufe Alves|7|0a161c
 Karim Coulibaly|7|0s19
 Kaylen Hinds|7|0m0u
 Kürşat Duymuş|7|161h
-Lambert Verdonk|7|0g10
 Landon Emenalo|7|0k12
 Laurent Charvet|7|0k0q0t
 Laurie Brown|7|0m0w
 Lelio Antoniotti|7|0104
 Len Goulden|7|0k0y
-Les Sealey|7|0o0r0y
 Luca Saudati|7|0206
 Luciano Magistrelli|7|0206
 Luciano Tessari|7|070c
@@ -6784,14 +6779,12 @@ Paddy Sloan|7|020m0o
 Pat Dunne|7|0f0o
 Pat Heard|7|0f0r0t
 Paul Kitson|7|0t0y
-Paul Rideout|7|0f0n0r
 Paulo Jorge Vieira Alves|7|0z1s
 Pedro Areso|7|050i0l
 Philippe Brunel|7|1011
 Pierluigi Brivio|7|0609
 Pizo Gómez|7|080a
 Ralph Birkett|7|0m0t
-Ralph Brand|7|0n0q
 Raúl Nogués|7|10111a
 Reg Chester|7|0o0r
 Renato Benaglia|7|070c
@@ -6841,6 +6834,7 @@ Wallyson Mallmann|7|0q1c
 Walter De Vecchi|7|0209
 Warney Cresswell|7|0f0w
 Werner Görts|7|0v19
+Werner Weist|7|0p19
 William Owusu|7|1c1f
 Yaroslav Mikhailov|7|171q
 Yasin Sülün|7|161i
@@ -6900,6 +6894,7 @@ Bill Dale|6|0o0q
 Bino|6|0x1c
 Birol Pekel|6|161m
 Bob Turnbull|6|0k0m
+Bobby Mimms|6|0f0q0w
 Boris Mathis|6|000f
 Boy de Jong|6|131f
 Bradley Diallo|6|101j
@@ -6934,7 +6929,6 @@ David Nelson|6|0m0w
 David Pratt|6|121g
 Davide Falcioni|6|0107
 Deniz Doğan Mehmet|6|0m0o0y
-Derek Mountfield|6|0f0r
 Dionisio Arce|6|0409
 Domenico Casati|6|0106
 Doğanay Kılıç|6|1i1l
@@ -6952,7 +6946,6 @@ Elpidio Coppa|6|0203
 Emiliano Bigica|6|0709
 Emiliano Rey|6|0514
 Emmanuel Tetteh|6|1h1i
-Enrico Alberto|6|001a
 Enrique Claramunt|6|0e0h
 Erce Kardeşler|6|1h1i
 Ergun Öztuna|6|1i1m
@@ -6962,7 +6955,6 @@ Fabio Nigro|6|040l
 Fabrizio Lorieri|6|030c
 Fahrettin Durak|6|1d1i
 Ferhat Yazgan|6|0u1h
-Fernando Mendes|6|0x0z1c
 Fernando Zappia|6|0l11
 Florian Valot|6|1a1k
 Francesco Baldini|6|0109
@@ -6988,6 +6980,7 @@ Giovanni Piacentini|6|06070c
 Giovanni Vavassori|6|0609
 Giuliano Terraneo|6|0204
 Giuseppe Carlo Ferrari|6|0406
+Graham Stuart|6|0f0k
 Guido Corbelli|6|0206
 Guido Gianfardoni|6|0103
 Guido Magherini|6|0204
@@ -7004,7 +6997,6 @@ Hermenegildo Elices|6|081n
 Horst Bertl|6|0p0s
 Hussayn Touati|6|001k
 Ian Hamilton|6|0k0r
-Ivan Brnić|6|151l
 Ivan Režić|6|0315
 Ivano Trotta|6|0109
 Jack Cape|6|0o0t
@@ -7062,6 +7054,7 @@ Leonhard Haas|6|0j0s
 Les Bennett|6|0w0y
 Liam Burt|6|0n12
 Lilian Martin|6|101a
+Livio Pin|6|0109
 Luca Mondini|6|030409
 Lucio Dell'Angelo|6|020607
 Luigi Forlano|6|0102
@@ -7076,7 +7069,6 @@ Marijan Kovačević|6|0s0u
 Mario Da Pozzo|6|0309
 Mario Renosto|6|020c
 Marius Walter|6|00111a
-Mark Higgins|6|0f0o
 Massimo Storgato|6|010406
 Massimo Tarantino|6|0309
 Mathys Angély|6|0u1f
@@ -7116,6 +7108,7 @@ Paolo Giovannelli|6|010c
 Paolo Sirena|6|030c
 Paolo Todeschini|6|02040609
 Pat Howard|6|0m0t
+Paul Rideout|6|0f0n0r
 Paulo Pereira|6|0x0z
 Petar Manola|6|000409
 Peter Kyle|6|0m0r0w0y1g
@@ -7194,7 +7187,6 @@ Walter Pontel|6|0309
 Wayne Biggins|6|0q12
 Wayne Clarke|6|0f0q
 Werner Dreßel|6|0p0s19
-Werner Weist|6|0p19
 William Campbell|6|0f0m0o
 William Charles Lambe|6|050m
 William Hunter|6|0o1g
@@ -7297,8 +7289,8 @@ Dario Baccin|5|0109
 Dave Davidson|5|0t1g
 David Black|5|0m0w
 David Jenkins|5|0m0w
-David Lawson|5|0f0t
 Davide Sinigaglia|5|0306
+Derek Mountfield|5|0f0r
 Des McLean|5|0m12
 Dino Bovoli|5|0306
 Dirk Weetendorf|5|0s19
@@ -7393,6 +7385,7 @@ Jack Hillman|5|0f0q
 James Balagizi|5|0q1g
 James Bigden|5|0m0y
 James Blair|5|0m0q
+James Harrop|5|0r1g
 James Squair|5|010t
 James Stewart|5|0n0t
 Javier Claut|5|0h0l
@@ -7445,7 +7438,6 @@ Leonardo Occhipinti|5|0307
 Leonardo Pettinari|5|0607
 Les Henley|5|0m0y
 Lino Grava|5|0203
-Livio Pin|5|0109
 Lorenzo Lucchesi|5|0107
 Luca Ceccarelli|5|020307
 Lucas Lavallée|5|111k
@@ -7463,6 +7455,7 @@ Mariano Arini|5|090c
 Marino Magrin|5|0106
 Marinus Bester|5|0s191q
 Mario Mereghetti|5|030406
+Mark Higgins|5|0f0o
 Mark Lillis|5|0q0r
 Mark Robson|5|0w0y
 Mark Seagraves|5|0q1g
@@ -7502,6 +7495,8 @@ Nicolas Bonnal|5|111a
 Nicolas Raynier|5|111a
 Nicolas Šumský|5|0l1a
 Norman Low|5|0f1g
+Nosa Edward Obaretin|5|0209
+Osvaldo Silva|5|0x1c
 Oğuz Sabankay|5|1d1l
 Paolo Agosteo|5|0304
 Paolo Jacobini|5|090c
@@ -7510,6 +7505,7 @@ Paolo Monelli|5|0407
 Pascal Fugier|5|0010
 Pat Finnerhan|5|0q1g
 Patrick Gordon|5|0f1g
+Paul Byrne|5|0m12
 Paul Holz|5|0p1q
 Paul Ritchie|5|0n0q
 Paul Taylor|5|0q1f
@@ -7655,7 +7651,6 @@ Billy Lewis|4|0f0q
 Billy Linward|4|0m0y
 Billy Manuel|4|0k0w
 Billy Minter|4|0m0w
-Billy Scott|4|0f1g
 Bobby Duncan|4|070q1g
 Bobby McAlinden|4|0q0r
 Brian Pinas|4|0t13
@@ -7688,6 +7683,7 @@ Danilo Michelini|4|070c
 Dave Gardner|4|0t0y
 Dave Simmons|4|0m0r
 David Hannah|4|0m1g
+David Lawson|4|0f0t
 David Murray|4|0f0n1g
 David Terrier|4|0t0y
 Davide Cais|4|0106
@@ -7770,7 +7766,6 @@ James Buchan|4|0m0q
 James Cairns|4|0o0q
 James Cameron|4|0n1g
 James Fisher|4|0o0r
-James Harrop|4|0r1g
 James Harrower|4|0t1g
 Jan Hassink|4|0g1e
 Jason Cundy|4|0k0w
@@ -7854,12 +7849,10 @@ Mitchell Thomas|4|0w0y
 Neil McNab|4|0q0w
 Nesta Guinness-Walker|4|0k0w
 Nicolás Santacatalina Ferreres|4|050e
-Nosa Edward Obaretin|4|0209
 Oliviero Garlini|4|030406
 Oliviero Mascheroni|4|02030c
 Onofrio Fusco|4|060c
 Osman Denizci|4|1h1i1m
-Osvaldo Silva|4|0x1c
 Ottavio Morgia|4|0409
 Ottorino Piotti|4|0206
 Pablo Facundo Bonvín|4|0t14
@@ -7972,6 +7965,7 @@ Bill Paterson|3|0n0t
 Bill White|3|0m1g
 Billy Henry|3|0n0q
 Billy Lindsay|3|0f0t
+Billy Scott|3|0f1g
 Billy Sperrin|3|0k0w
 Billy Williamson|3|0n0q
 Bob Kelso|3|0f1g
@@ -8061,6 +8055,7 @@ James Cumming|3|0q0y
 James Henderson|3|0m0n
 James Logan|3|0n0r
 James Marshall|3|0m0n0y
+James Welford|3|0r12
 Jim Melrose|3|0q12
 Jim Pearson|3|0f0t
 Jimmy Bauchop|3|0w12
@@ -8191,6 +8186,7 @@ Vicente Morera Amigo|3|050e0i
 Vincenzo Sgambato|3|0309
 Víctor Marro|3|080e
 Wallace Duffy|3|0n12
+Walter Speggiorin|3|040709
 Wilf Grant|3|0q0t
 Wilf Woodcock|3|0o0q
 Willi Soya|3|191q
@@ -8205,6 +8201,7 @@ Adem İbrahimoğlu|2|161m
 Adnan İlgin|2|1d1i
 Agostino Gamba|2|0109
 Ahmet Tuna Kozan|2|1d1i
+Aidan McQueen|2|0110
 Alain Vandeputte|2|111k
 Alberto Citterio|2|0306
 Alec McCartney|2|0f0y
@@ -8253,7 +8250,6 @@ Catullo Gadda|2|020x
 Cesare Cevenini|2|0203
 Charlie McEleny|2|0r12
 Charlie Whitchurch|2|0w0y
-Chiclete|2|161c
 Christian Delachet|2|101a
 Claudio Bandoni|2|03040709
 Claudio Bonomi|2|0709
@@ -8330,7 +8326,6 @@ Jackie Milburn|2|0k0t
 James Reid|2|0w0y
 James Saunders|2|0k0o
 James Stark|2|0k0n
-James Welford|2|0r12
 Jean-Jacques Kretzschmar|2|111a
 Jean-Marc Valadier|2|001a
 Jean-Pierre Orts|2|0011
@@ -8463,7 +8458,6 @@ Vincenzo Occhetta|2|0102
 Vladimir Mescheryakov|2|1718
 Volkan Glatt|2|1d1l
 Wally McReddie|2|0q12
-Walter Speggiorin|2|040709
 Wilf Toman|2|0f0t
 William Douglas|2|0o0q
 William Dunning|2|0r12
